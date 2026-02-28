@@ -1,0 +1,22 @@
+{
+  "name": "sku-matcher",
+  "version": "1.0.0",
+  "description": "Matching automático de SKUs entre eDelivery y SoftRestaurant usando scoring explicable",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js",
+    "demo": "node scripts/getProducts.js && node index.js --internal data/internal.json --external data/sample_external.xlsx --out data/output.xlsx",
+    "test": "node --test tests/scorer.test.js"
+  },
+  "dependencies": {
+    "xlsx": "^0.18.5",
+    "mssql": "^12.2.0"
+  },
+  "devDependencies": {},
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "author": "",
+  "license": "MIT"
+}

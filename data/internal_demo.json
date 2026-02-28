@@ -1,0 +1,92 @@
+[
+  {
+    "idproducto": 680,
+    "Nombre producto": "E. CAPRESE",
+    "descripcion grupo": "BARCAS DE QUESO",
+    "precio": "127,00"
+  },
+  {
+    "idproducto": 681,
+    "Nombre producto": "E. CEB. Q.",
+    "descripcion grupo": "BARCAS DE QUESO",
+    "precio": "127,00"
+  },
+  {
+    "idproducto": 682,
+    "Nombre producto": "E. 4 QUESOS",
+    "descripcion grupo": "BARCAS DE QUESO",
+    "precio": "127,00"
+  },
+  {
+    "idproducto": 683,
+    "Nombre producto": "E. LIBANESA",
+    "descripcion grupo": "BARCAS DE VERDURA",
+    "precio": "127,00"
+  },
+  {
+    "idproducto": 684,
+    "Nombre producto": "E. NAP.",
+    "descripcion grupo": "BARCAS DE CARNE",
+    "precio": "127,00"
+  },
+  {
+    "idproducto": 685,
+    "Nombre producto": "E. Q. C/ JAM.",
+    "descripcion grupo": "BARCAS DE QUESO",
+    "precio": "127,00"
+  },
+  {
+    "idproducto": 686,
+    "Nombre producto": "E. Q. C/ MORR.",
+    "descripcion grupo": "BARCAS DE QUESO",
+    "precio": "127,00"
+  },
+  {
+    "idproducto": 687,
+    "Nombre producto": "E. CRIOLLA",
+    "descripcion grupo": "BARCAS DE CARNE",
+    "precio": "127,00"
+  },
+  {
+    "idproducto": 688,
+    "Nombre producto": "E. CARNE X2 S/GLUTEN",
+    "descripcion grupo": "ALIMENTOS SIN GLUTEN",
+    "precio": "265,00"
+  },
+  {
+    "idproducto": 689,
+    "Nombre producto": "E. HUMITA",
+    "descripcion grupo": "BARCAS DE VERDURA",
+    "precio": "127,00"
+  },
+  {
+    "idproducto": 690,
+    "Nombre producto": "Empanada de carne asadita",
+    "descripcion grupo": "BARCAS DE CARNE",
+    "precio": "127,00"
+  },
+  {
+    "idproducto": 691,
+    "Nombre producto": "Empanada Olivia",
+    "descripcion grupo": "BARCAS DE QUESO",
+    "precio": "127,00"
+  },
+  {
+    "idproducto": 692,
+    "Nombre producto": "COCA 1L",
+    "descripcion grupo": "BEBIDAS",
+    "precio": "1200,00"
+  },
+  {
+    "idproducto": 693,
+    "Nombre producto": "COCA 500ML",
+    "descripcion grupo": "BEBIDAS",
+    "precio": "800,00"
+  },
+  {
+    "idproducto": 694,
+    "Nombre producto": "AGUA MIN. 500ML",
+    "descripcion grupo": "BEBIDAS",
+    "precio": "500,00"
+  }
+]

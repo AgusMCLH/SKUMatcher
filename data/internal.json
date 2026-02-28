@@ -1,0 +1,5324 @@
+[
+  {
+    "idproducto": "2702",
+    "Nombre producto": "E. CARNE X2 S/GLUTEN",
+    "descripcion grupo": "ALIMENTOS SIN GLUTEN",
+    "precio": 265
+  },
+  {
+    "idproducto": "2712",
+    "Nombre producto": "PIZZA CON SALSA CHICA S/GLUTEN",
+    "descripcion grupo": "ALIMENTOS SIN GLUTEN",
+    "precio": 118
+  },
+  {
+    "idproducto": "2701",
+    "Nombre producto": "EMP. J. Y QUESO X2 S/GLUTEN",
+    "descripcion grupo": "ALIMENTOS SIN GLUTEN",
+    "precio": 265
+  },
+  {
+    "idproducto": "2703",
+    "Nombre producto": "E, POLLO X2 S/GLUTEN",
+    "descripcion grupo": "ALIMENTOS SIN GLUTEN",
+    "precio": 265
+  },
+  {
+    "idproducto": "2704",
+    "Nombre producto": "TARTA PUERROS S/GLUTEN",
+    "descripcion grupo": "ALIMENTOS SIN GLUTEN",
+    "precio": 310
+  },
+  {
+    "idproducto": "2705",
+    "Nombre producto": "TARTA J Y QUESO S/GLUTEN",
+    "descripcion grupo": "ALIMENTOS SIN GLUTEN",
+    "precio": 336
+  },
+  {
+    "idproducto": "2706",
+    "Nombre producto": "TARTA ZAPALLITOS S/GLUTEN",
+    "descripcion grupo": "ALIMENTOS SIN GLUTEN",
+    "precio": 336
+  },
+  {
+    "idproducto": "2707",
+    "Nombre producto": "TARTA POLLO S/GLUTEN",
+    "descripcion grupo": "ALIMENTOS SIN GLUTEN",
+    "precio": 360
+  },
+  {
+    "idproducto": "2708",
+    "Nombre producto": "PASCUALINA S/GLUTEN",
+    "descripcion grupo": "ALIMENTOS SIN GLUTEN",
+    "precio": 360
+  },
+  {
+    "idproducto": "2709",
+    "Nombre producto": "PIZZA X500GS C/MUZZA",
+    "descripcion grupo": "ALIMENTOS SIN GLUTEN",
+    "precio": 360
+  },
+  {
+    "idproducto": "2710",
+    "Nombre producto": "PIZZA X 140GS J,MUZZA,ACEITUNAS",
+    "descripcion grupo": "ALIMENTOS SIN GLUTEN",
+    "precio": 130
+  },
+  {
+    "idproducto": "2711",
+    "Nombre producto": "PIZZA C/SALSA GRANDE S/GLUTEN",
+    "descripcion grupo": "ALIMENTOS SIN GLUTEN",
+    "precio": 270
+  },
+  {
+    "idproducto": "47026",
+    "Nombre producto": "BUDIN",
+    "descripcion grupo": "ALIMENTOS SIN GLUTEN",
+    "precio": 115
+  },
+  {
+    "idproducto": "47030",
+    "Nombre producto": "SALSA P/ACOMPAÑAR",
+    "descripcion grupo": "ALIMENTOS SIN GLUTEN",
+    "precio": 38
+  },
+  {
+    "idproducto": "47032",
+    "Nombre producto": "A-P YA GOURMET",
+    "descripcion grupo": "ALIMENTOS SIN GLUTEN",
+    "precio": 132
+  },
+  {
+    "idproducto": "47029",
+    "Nombre producto": "PIZZA X 500G MUZZA ACEITUNAS",
+    "descripcion grupo": "ALIMENTOS SIN GLUTEN",
+    "precio": 285
+  },
+  {
+    "idproducto": "47040",
+    "Nombre producto": "A-COSTO ENVIO",
+    "descripcion grupo": "ALIMENTOS SIN GLUTEN",
+    "precio": 85
+  },
+  {
+    "idproducto": "06126",
+    "Nombre producto": "TORTELINES DELIVERY",
+    "descripcion grupo": "BEBIDAS C/ALCOHOL",
+    "precio": 460
+  },
+  {
+    "idproducto": "06157",
+    "Nombre producto": "CASTEL PUJOL CLASICO 375 CC",
+    "descripcion grupo": "BEBIDAS C/ALCOHOL",
+    "precio": 0
+  },
+  {
+    "idproducto": "06158",
+    "Nombre producto": "CARRAU CAB. SAUV. RESERVA 750.CC",
+    "descripcion grupo": "BEBIDAS C/ALCOHOL",
+    "precio": 498
+  },
+  {
+    "idproducto": "06159",
+    "Nombre producto": "CASTEL PUJOL TANNAT CLAS 750.CC",
+    "descripcion grupo": "BEBIDAS C/ALCOHOL",
+    "precio": 498
+  },
+  {
+    "idproducto": "06160",
+    "Nombre producto": "CASTEL PUJOL RESERVA 750.CC",
+    "descripcion grupo": "BEBIDAS C/ALCOHOL",
+    "precio": 498
+  },
+  {
+    "idproducto": "06161",
+    "Nombre producto": "CARRAU MERLOT RESERVA 750.CC",
+    "descripcion grupo": "BEBIDAS C/ALCOHOL",
+    "precio": 498
+  },
+  {
+    "idproducto": "06162",
+    "Nombre producto": "CARRAU ROSE 750.CC",
+    "descripcion grupo": "BEBIDAS C/ALCOHOL",
+    "precio": 0
+  },
+  {
+    "idproducto": "06163",
+    "Nombre producto": "CARRAU ROSE Y TANNAT 280.CC",
+    "descripcion grupo": "BEBIDAS C/ALCOHOL",
+    "precio": 0
+  },
+  {
+    "idproducto": "06164",
+    "Nombre producto": "CARRAU SAV BLANC 375.CC",
+    "descripcion grupo": "BEBIDAS C/ALCOHOL",
+    "precio": 0
+  },
+  {
+    "idproducto": "06165",
+    "Nombre producto": "CARRAU SAV BLANC 750.CC",
+    "descripcion grupo": "BEBIDAS C/ALCOHOL",
+    "precio": 498
+  },
+  {
+    "idproducto": "06166",
+    "Nombre producto": "CARRAU TANNAT RESERVA 750.CC",
+    "descripcion grupo": "BEBIDAS C/ALCOHOL",
+    "precio": 498
+  },
+  {
+    "idproducto": "06167",
+    "Nombre producto": "COPA DE VINO",
+    "descripcion grupo": "BEBIDAS C/ALCOHOL",
+    "precio": 0
+  },
+  {
+    "idproducto": "06168",
+    "Nombre producto": "DON PASCUAL CAB. SAUV. RESERVA 750.CC",
+    "descripcion grupo": "BEBIDAS C/ALCOHOL",
+    "precio": 351
+  },
+  {
+    "idproducto": "06169",
+    "Nombre producto": "CARRAU ALTOS 3/4",
+    "descripcion grupo": "BEBIDAS C/ALCOHOL",
+    "precio": 384
+  },
+  {
+    "idproducto": "06170",
+    "Nombre producto": "H.STAGNARI  MARSELLAN",
+    "descripcion grupo": "BEBIDAS C/ALCOHOL",
+    "precio": 440
+  },
+  {
+    "idproducto": "06155",
+    "Nombre producto": "CARRAU TANNAT 750.CC",
+    "descripcion grupo": "BEBIDAS C/ALCOHOL",
+    "precio": 498
+  },
+  {
+    "idproducto": "2144",
+    "Nombre producto": "DON PASCUAL TANNAT CALS",
+    "descripcion grupo": "BEBIDAS C/ALCOHOL",
+    "precio": 298
+  },
+  {
+    "idproducto": "2145",
+    "Nombre producto": "DON PASCUAL CAB, SAB, CALS 375CC",
+    "descripcion grupo": "BEBIDAS C/ALCOHOL",
+    "precio": 0
+  },
+  {
+    "idproducto": "2146",
+    "Nombre producto": "DON PASCUAL CAB, SAB, CALS 750CC",
+    "descripcion grupo": "BEBIDAS C/ALCOHOL",
+    "precio": 298
+  },
+  {
+    "idproducto": "2147",
+    "Nombre producto": "H.STAGNARI-GRAN GUARDA",
+    "descripcion grupo": "BEBIDAS C/ALCOHOL",
+    "precio": 460
+  },
+  {
+    "idproducto": "2148",
+    "Nombre producto": "H.STAGNARI-PREMIER",
+    "descripcion grupo": "BEBIDAS C/ALCOHOL",
+    "precio": 410
+  },
+  {
+    "idproducto": "2149",
+    "Nombre producto": "DON PASCUAL B. B. DE NOIRS 750CC",
+    "descripcion grupo": "BEBIDAS C/ALCOHOL",
+    "precio": 241
+  },
+  {
+    "idproducto": "2150",
+    "Nombre producto": "DON PASCUAL ROBLE TANNAT 750CC",
+    "descripcion grupo": "BEBIDAS C/ALCOHOL",
+    "precio": 432
+  },
+  {
+    "idproducto": "2151",
+    "Nombre producto": "DON PASCUAL TANNAT MERLOT 375CC",
+    "descripcion grupo": "BEBIDAS C/ALCOHOL",
+    "precio": 0
+  },
+  {
+    "idproducto": "2152",
+    "Nombre producto": "DON PASCUAL TANNAT MERLOT 750CC",
+    "descripcion grupo": "BEBIDAS C/ALCOHOL",
+    "precio": 240
+  },
+  {
+    "idproducto": "2153",
+    "Nombre producto": "DON PASCUAL CLASICO 375CC",
+    "descripcion grupo": "BEBIDAS C/ALCOHOL",
+    "precio": 0
+  },
+  {
+    "idproducto": "2154",
+    "Nombre producto": "DON PASCUAL CLASICO 750CC",
+    "descripcion grupo": "BEBIDAS C/ALCOHOL",
+    "precio": 298
+  },
+  {
+    "idproducto": "2143",
+    "Nombre producto": "CHAMPAGNE CHANDON",
+    "descripcion grupo": "BEBIDAS C/ALCOHOL",
+    "precio": 480
+  },
+  {
+    "idproducto": "06171",
+    "Nombre producto": "GIM MEN PUZZLE 2008 750.CC",
+    "descripcion grupo": "BEBIDAS C/ALCOHOL",
+    "precio": 441
+  },
+  {
+    "idproducto": "06172",
+    "Nombre producto": "GIM MEN TANNAT PREMIUM 2006 750.CC",
+    "descripcion grupo": "BEBIDAS C/ALCOHOL",
+    "precio": 620
+  },
+  {
+    "idproducto": "06173",
+    "Nombre producto": "GIM MEN SAUV BLANC 750.CC",
+    "descripcion grupo": "BEBIDAS C/ALCOHOL",
+    "precio": 238
+  },
+  {
+    "idproducto": "06174",
+    "Nombre producto": "GIM MEN TANNAT ALT RES 2008",
+    "descripcion grupo": "BEBIDAS C/ALCOHOL",
+    "precio": 375
+  },
+  {
+    "idproducto": "06175",
+    "Nombre producto": "GIM MEN TANNAT ROSE 750.CC",
+    "descripcion grupo": "BEBIDAS C/ALCOHOL",
+    "precio": 238
+  },
+  {
+    "idproducto": "06176",
+    "Nombre producto": "GIM MEN C S ALTA RES 2008 750.CC",
+    "descripcion grupo": "BEBIDAS C/ALCOHOL",
+    "precio": 375
+  },
+  {
+    "idproducto": "06177",
+    "Nombre producto": "LA BARCA TANNAT MERLOT 375.CC",
+    "descripcion grupo": "BEBIDAS C/ALCOHOL",
+    "precio": 175
+  },
+  {
+    "idproducto": "06178",
+    "Nombre producto": "LA BARCA TANNAT MERLOT 750.CC",
+    "descripcion grupo": "BEBIDAS C/ALCOHOL",
+    "precio": 245
+  },
+  {
+    "idproducto": "06179",
+    "Nombre producto": "HSTAGNARI MARSELLAN",
+    "descripcion grupo": "BEBIDAS C/ALCOHOL",
+    "precio": 460
+  },
+  {
+    "idproducto": "06180",
+    "Nombre producto": "TRAPICHE CAB SAUV CLASICO 750.CC",
+    "descripcion grupo": "BEBIDAS C/ALCOHOL",
+    "precio": 230
+  },
+  {
+    "idproducto": "06181",
+    "Nombre producto": "TRAPICHE CLAS MALBEC ROBLE 750.CC",
+    "descripcion grupo": "BEBIDAS C/ALCOHOL",
+    "precio": 365
+  },
+  {
+    "idproducto": "06182",
+    "Nombre producto": "TRAPICHE CLAS MALBEC 187.CC",
+    "descripcion grupo": "BEBIDAS C/ALCOHOL",
+    "precio": 0
+  },
+  {
+    "idproducto": "06183",
+    "Nombre producto": "TRAPICHE CLAS MALBEC 750.CC",
+    "descripcion grupo": "BEBIDAS C/ALCOHOL",
+    "precio": 230
+  },
+  {
+    "idproducto": "06184",
+    "Nombre producto": "TRAPICHE CLASICO 750.CC",
+    "descripcion grupo": "BEBIDAS C/ALCOHOL",
+    "precio": 230
+  },
+  {
+    "idproducto": "06186",
+    "Nombre producto": "TRAPICHE ROSE 750.CC",
+    "descripcion grupo": "BEBIDAS C/ALCOHOL",
+    "precio": 220
+  },
+  {
+    "idproducto": "06187",
+    "Nombre producto": "TRAPICHE SAUV BLANC 750.CC",
+    "descripcion grupo": "BEBIDAS C/ALCOHOL",
+    "precio": 0
+  },
+  {
+    "idproducto": "06188",
+    "Nombre producto": "TRAPICHE SAUV BLANC 375.CC",
+    "descripcion grupo": "BEBIDAS C/ALCOHOL",
+    "precio": 0
+  },
+  {
+    "idproducto": "06189",
+    "Nombre producto": "VINO ROSADO EN CAJA",
+    "descripcion grupo": "BEBIDAS C/ALCOHOL",
+    "precio": 72
+  },
+  {
+    "idproducto": "06190",
+    "Nombre producto": "VINO TINTO EN CAJA",
+    "descripcion grupo": "BEBIDAS C/ALCOHOL",
+    "precio": 72
+  },
+  {
+    "idproducto": "06185",
+    "Nombre producto": "TRAPICHE ROBLE 750.CC",
+    "descripcion grupo": "BEBIDAS C/ALCOHOL",
+    "precio": 361
+  },
+  {
+    "idproducto": "06156",
+    "Nombre producto": "CARRAU CEPAS NOBLES. 750.CC",
+    "descripcion grupo": "BEBIDAS C/ALCOHOL",
+    "precio": 498
+  },
+  {
+    "idproducto": "2506",
+    "Nombre producto": "AGUA SALUS 1 1/2 C GAS",
+    "descripcion grupo": "BEBIDAS S/ALCOHOL",
+    "precio": 130
+  },
+  {
+    "idproducto": "2507",
+    "Nombre producto": "AGUA SALUS 1 1/2 SIN GAS",
+    "descripcion grupo": "BEBIDAS S/ALCOHOL",
+    "precio": 130
+  },
+  {
+    "idproducto": "2505",
+    "Nombre producto": "AGUA SALUS 500CC",
+    "descripcion grupo": "BEBIDAS S/ALCOHOL",
+    "precio": 90
+  },
+  {
+    "idproducto": "06135",
+    "Nombre producto": "MEDALLON DE CERDO GRILLE",
+    "descripcion grupo": "CARNES",
+    "precio": 260
+  },
+  {
+    "idproducto": "06136",
+    "Nombre producto": "PECHUGA DE POLLO GRILLE",
+    "descripcion grupo": "CARNES",
+    "precio": 220
+  },
+  {
+    "idproducto": "06138",
+    "Nombre producto": "POLLO PALLARD",
+    "descripcion grupo": "CARNES",
+    "precio": 230
+  },
+  {
+    "idproducto": "06139",
+    "Nombre producto": "ROULLE DE POLLO",
+    "descripcion grupo": "CARNES",
+    "precio": 230
+  },
+  {
+    "idproducto": "06140",
+    "Nombre producto": "SALMON A LA PLANCHA",
+    "descripcion grupo": "CARNES",
+    "precio": 260
+  },
+  {
+    "idproducto": "06137",
+    "Nombre producto": "PESCA DEL  DIA",
+    "descripcion grupo": "CARNES",
+    "precio": 230
+  },
+  {
+    "idproducto": "06133",
+    "Nombre producto": "FINGERS DE ENTRECOT",
+    "descripcion grupo": "CARNES",
+    "precio": 255
+  },
+  {
+    "idproducto": "06127",
+    "Nombre producto": "BISTEC A LA ROMANA",
+    "descripcion grupo": "CARNES",
+    "precio": 255
+  },
+  {
+    "idproducto": "06128",
+    "Nombre producto": "CERDO AGRIDULCE",
+    "descripcion grupo": "CARNES",
+    "precio": 280
+  },
+  {
+    "idproducto": "06129",
+    "Nombre producto": "COMPLEMENTO CARNE ESTOFADA",
+    "descripcion grupo": "CARNES",
+    "precio": 55
+  },
+  {
+    "idproducto": "06130",
+    "Nombre producto": "COMPLEMENTO PRESA DE POLLO",
+    "descripcion grupo": "CARNES",
+    "precio": 48
+  },
+  {
+    "idproducto": "06131",
+    "Nombre producto": "CORDERO AL ROMERO",
+    "descripcion grupo": "CARNES",
+    "precio": 290
+  },
+  {
+    "idproducto": "06132",
+    "Nombre producto": "CORDERO EN SU SALSA",
+    "descripcion grupo": "CARNES",
+    "precio": 290
+  },
+  {
+    "idproducto": "06134",
+    "Nombre producto": "LENGUADO CRISPY DE NUECES",
+    "descripcion grupo": "CARNES",
+    "precio": 320
+  },
+  {
+    "idproducto": "242143",
+    "Nombre producto": "LATA  CERVEZA 500CC",
+    "descripcion grupo": "CERVEZAS",
+    "precio": 135
+  },
+  {
+    "idproducto": "2141",
+    "Nombre producto": "CERVEZA PATRICIA 1LT",
+    "descripcion grupo": "CERVEZAS",
+    "precio": 202
+  },
+  {
+    "idproducto": "2142",
+    "Nombre producto": "CERVEZA PILSEN 1LT",
+    "descripcion grupo": "CERVEZAS",
+    "precio": 202
+  },
+  {
+    "idproducto": "5001",
+    "Nombre producto": "32 MONTEVIDEANA F",
+    "descripcion grupo": "EMP DE CARNE FRITAS",
+    "precio": 127
+  },
+  {
+    "idproducto": "5002",
+    "Nombre producto": "25 CRIOLLA F",
+    "descripcion grupo": "EMP DE CARNE FRITAS",
+    "precio": 127
+  },
+  {
+    "idproducto": "5003",
+    "Nombre producto": "28 TURCA F",
+    "descripcion grupo": "EMP DE CARNE FRITAS",
+    "precio": 127
+  },
+  {
+    "idproducto": "5004",
+    "Nombre producto": "31 CHILENA :F",
+    "descripcion grupo": "EMP DE CARNE FRITAS",
+    "precio": 127
+  },
+  {
+    "idproducto": "5005",
+    "Nombre producto": "31 CHILENA :F",
+    "descripcion grupo": "EMP DE CARNE FRITAS",
+    "precio": 127
+  },
+  {
+    "idproducto": "5006",
+    "Nombre producto": "30 CORDOBESA :F",
+    "descripcion grupo": "EMP DE CARNE FRITAS",
+    "precio": 127
+  },
+  {
+    "idproducto": "5007",
+    "Nombre producto": "25 CRIOLLA :F",
+    "descripcion grupo": "EMP DE CARNE FRITAS",
+    "precio": 127
+  },
+  {
+    "idproducto": "5008",
+    "Nombre producto": "26 MALVIN :F",
+    "descripcion grupo": "EMP DE CARNE FRITAS",
+    "precio": 127
+  },
+  {
+    "idproducto": "5009",
+    "Nombre producto": "29 MENDOCINA :F",
+    "descripcion grupo": "EMP DE CARNE FRITAS",
+    "precio": 127
+  },
+  {
+    "idproducto": "5010",
+    "Nombre producto": "27 PAMPERA :F",
+    "descripcion grupo": "EMP DE CARNE FRITAS",
+    "precio": 127
+  },
+  {
+    "idproducto": "5011",
+    "Nombre producto": "33 SULTANA :F",
+    "descripcion grupo": "EMP DE CARNE FRITAS",
+    "precio": 127
+  },
+  {
+    "idproducto": "5012",
+    "Nombre producto": "28 TURCA :F",
+    "descripcion grupo": "EMP DE CARNE FRITAS",
+    "precio": 127
+  },
+  {
+    "idproducto": "1002",
+    "Nombre producto": "26 MALVIN H",
+    "descripcion grupo": "EMP DE CARNE HORNO",
+    "precio": 127
+  },
+  {
+    "idproducto": "1005",
+    "Nombre producto": "29 MENDOCINA :H",
+    "descripcion grupo": "EMP DE CARNE HORNO",
+    "precio": 127
+  },
+  {
+    "idproducto": "1008",
+    "Nombre producto": "32 MONTEVIDEANA :H",
+    "descripcion grupo": "EMP DE CARNE HORNO",
+    "precio": 127
+  },
+  {
+    "idproducto": "1003",
+    "Nombre producto": "27 PAMPERA :H",
+    "descripcion grupo": "EMP DE CARNE HORNO",
+    "precio": 127
+  },
+  {
+    "idproducto": "1009",
+    "Nombre producto": "33 EMP SULTANA :H",
+    "descripcion grupo": "EMP DE CARNE HORNO",
+    "precio": 127
+  },
+  {
+    "idproducto": "1004",
+    "Nombre producto": "28 TURCA :H",
+    "descripcion grupo": "EMP DE CARNE HORNO",
+    "precio": 127
+  },
+  {
+    "idproducto": "1007",
+    "Nombre producto": "31 CHILENA :H",
+    "descripcion grupo": "EMP DE CARNE HORNO",
+    "precio": 127
+  },
+  {
+    "idproducto": "1006",
+    "Nombre producto": "30 CORDOBESA :H",
+    "descripcion grupo": "EMP DE CARNE HORNO",
+    "precio": 127
+  },
+  {
+    "idproducto": "1001",
+    "Nombre producto": "25 CRIOLLA :H",
+    "descripcion grupo": "EMP DE CARNE HORNO",
+    "precio": 127
+  },
+  {
+    "idproducto": "06122",
+    "Nombre producto": "32 MONTEVIDEANA H",
+    "descripcion grupo": "EMP DE CARNE HORNO",
+    "precio": 127
+  },
+  {
+    "idproducto": "5101",
+    "Nombre producto": "36 MEDITERRANEA :F",
+    "descripcion grupo": "EMP DE POLLO FRITAS",
+    "precio": 127
+  },
+  {
+    "idproducto": "5102",
+    "Nombre producto": "35 POLLO :F",
+    "descripcion grupo": "EMP DE POLLO FRITAS",
+    "precio": 127
+  },
+  {
+    "idproducto": "5103",
+    "Nombre producto": "37 POLLO A LA CREMA :F",
+    "descripcion grupo": "EMP DE POLLO FRITAS",
+    "precio": 127
+  },
+  {
+    "idproducto": "5104",
+    "Nombre producto": "38 POLLO AL CURRY :F",
+    "descripcion grupo": "EMP DE POLLO FRITAS",
+    "precio": 127
+  },
+  {
+    "idproducto": "11022",
+    "Nombre producto": "36 MEDITERRANEA :H",
+    "descripcion grupo": "EMP DE POLLO HORNO",
+    "precio": 127
+  },
+  {
+    "idproducto": "11021",
+    "Nombre producto": "37 POLLO A LA CREMA :H",
+    "descripcion grupo": "EMP DE POLLO HORNO",
+    "precio": 127
+  },
+  {
+    "idproducto": "11041",
+    "Nombre producto": "38 POLLO AL CURRY :H",
+    "descripcion grupo": "EMP DE POLLO HORNO",
+    "precio": 127
+  },
+  {
+    "idproducto": "1010",
+    "Nombre producto": "35 POLLO :H",
+    "descripcion grupo": "EMP DE POLLO HORNO",
+    "precio": 127
+  },
+  {
+    "idproducto": "5207",
+    "Nombre producto": "19 LIBANESA :F",
+    "descripcion grupo": "EMP DE QUESO FRITAS",
+    "precio": 127
+  },
+  {
+    "idproducto": "5208",
+    "Nombre producto": "20 NAPOLITANA :F",
+    "descripcion grupo": "EMP DE QUESO FRITAS",
+    "precio": 127
+  },
+  {
+    "idproducto": "5209",
+    "Nombre producto": "15 OLIVIA :F",
+    "descripcion grupo": "EMP DE QUESO FRITAS",
+    "precio": 127
+  },
+  {
+    "idproducto": "5204",
+    "Nombre producto": "21 CAPRESSE :F",
+    "descripcion grupo": "EMP DE QUESO FRITAS",
+    "precio": 127
+  },
+  {
+    "idproducto": "5205",
+    "Nombre producto": "11 CEBOLLA Y QUESO :F",
+    "descripcion grupo": "EMP DE QUESO FRITAS",
+    "precio": 127
+  },
+  {
+    "idproducto": "5206",
+    "Nombre producto": "18 CUATRO QUESOS :F",
+    "descripcion grupo": "EMP DE QUESO FRITAS",
+    "precio": 127
+  },
+  {
+    "idproducto": "5211",
+    "Nombre producto": "12 PIAMONTESA :F",
+    "descripcion grupo": "EMP DE QUESO FRITAS",
+    "precio": 127
+  },
+  {
+    "idproducto": "5212",
+    "Nombre producto": "10 QUESO CON JAMON :F",
+    "descripcion grupo": "EMP DE QUESO FRITAS",
+    "precio": 127
+  },
+  {
+    "idproducto": "5213",
+    "Nombre producto": "13 QUESO Y MORRONES :F",
+    "descripcion grupo": "EMP DE QUESO FRITAS",
+    "precio": 127
+  },
+  {
+    "idproducto": "5214",
+    "Nombre producto": "17 ROQUEFORT Y APIO :F",
+    "descripcion grupo": "EMP DE QUESO FRITAS",
+    "precio": 127
+  },
+  {
+    "idproducto": "5215",
+    "Nombre producto": "16 TANA :F",
+    "descripcion grupo": "EMP DE QUESO FRITAS",
+    "precio": 127
+  },
+  {
+    "idproducto": "5216",
+    "Nombre producto": "22 EMP TROPICAL :F",
+    "descripcion grupo": "EMP DE QUESO FRITAS",
+    "precio": 127
+  },
+  {
+    "idproducto": "5210",
+    "Nombre producto": "44 PALMITOS :F",
+    "descripcion grupo": "EMP DE QUESO FRITAS",
+    "precio": 127
+  },
+  {
+    "idproducto": "5201",
+    "Nombre producto": "14 ALEMANA :F",
+    "descripcion grupo": "EMP DE QUESO FRITAS",
+    "precio": 127
+  },
+  {
+    "idproducto": "0681",
+    "Nombre producto": "11 CEBOLLA Y QUESO :H",
+    "descripcion grupo": "EMP DE QUESO HORNO",
+    "precio": 127
+  },
+  {
+    "idproducto": "064014",
+    "Nombre producto": "14 ALEMANA :H",
+    "descripcion grupo": "EMP DE QUESO HORNO",
+    "precio": 127
+  },
+  {
+    "idproducto": "0680",
+    "Nombre producto": "21 CAPRESSE :H",
+    "descripcion grupo": "EMP DE QUESO HORNO",
+    "precio": 127
+  },
+  {
+    "idproducto": "0682",
+    "Nombre producto": "18 CUATRO QUESOS :H",
+    "descripcion grupo": "EMP DE QUESO HORNO",
+    "precio": 127
+  },
+  {
+    "idproducto": "0683",
+    "Nombre producto": "19 LIBANESA :H",
+    "descripcion grupo": "EMP DE QUESO HORNO",
+    "precio": 127
+  },
+  {
+    "idproducto": "0684",
+    "Nombre producto": "20 NAPOLITANA :H",
+    "descripcion grupo": "EMP DE QUESO HORNO",
+    "precio": 127
+  },
+  {
+    "idproducto": "0685",
+    "Nombre producto": "15 OLIVIA :H",
+    "descripcion grupo": "EMP DE QUESO HORNO",
+    "precio": 127
+  },
+  {
+    "idproducto": "0686",
+    "Nombre producto": "12 PIAMONTESA :H",
+    "descripcion grupo": "EMP DE QUESO HORNO",
+    "precio": 127
+  },
+  {
+    "idproducto": "0687",
+    "Nombre producto": "10 QUESO CON JAMON :H",
+    "descripcion grupo": "EMP DE QUESO HORNO",
+    "precio": 127
+  },
+  {
+    "idproducto": "0688",
+    "Nombre producto": "13 QUESO Y MORRONES :H",
+    "descripcion grupo": "EMP DE QUESO HORNO",
+    "precio": 127
+  },
+  {
+    "idproducto": "0689",
+    "Nombre producto": "17 ROQUEFORT Y APIO :H",
+    "descripcion grupo": "EMP DE QUESO HORNO",
+    "precio": 127
+  },
+  {
+    "idproducto": "0690",
+    "Nombre producto": "16 TANA :H",
+    "descripcion grupo": "EMP DE QUESO HORNO",
+    "precio": 127
+  },
+  {
+    "idproducto": "0691",
+    "Nombre producto": "22 TROPICAL :H",
+    "descripcion grupo": "EMP DE QUESO HORNO",
+    "precio": 127
+  },
+  {
+    "idproducto": "0699",
+    "Nombre producto": "44 PALMITOS :",
+    "descripcion grupo": "EMP DE QUESO HORNO",
+    "precio": 127
+  },
+  {
+    "idproducto": "5310",
+    "Nombre producto": "44 PALMITOS F",
+    "descripcion grupo": "EMP DE VERDURA FRITAS",
+    "precio": 127
+  },
+  {
+    "idproducto": "5307",
+    "Nombre producto": "41 POPEYE :F",
+    "descripcion grupo": "EMP DE VERDURA FRITAS",
+    "precio": 127
+  },
+  {
+    "idproducto": "5301",
+    "Nombre producto": "47 CHOPSUEY DE CERDO :F",
+    "descripcion grupo": "EMP DE VERDURA FRITAS",
+    "precio": 127
+  },
+  {
+    "idproducto": "5302",
+    "Nombre producto": "46 CHOPSUEY DE POLLO :F",
+    "descripcion grupo": "EMP DE VERDURA FRITAS",
+    "precio": 127
+  },
+  {
+    "idproducto": "5303",
+    "Nombre producto": "45 HONGOS INTEGRAL :F",
+    "descripcion grupo": "EMP DE VERDURA FRITAS",
+    "precio": 127
+  },
+  {
+    "idproducto": "5304",
+    "Nombre producto": "42 PUERROS :F",
+    "descripcion grupo": "EMP DE VERDURA FRITAS",
+    "precio": 127
+  },
+  {
+    "idproducto": "5305",
+    "Nombre producto": "45 HONGOS :F",
+    "descripcion grupo": "EMP DE VERDURA FRITAS",
+    "precio": 127
+  },
+  {
+    "idproducto": "5306",
+    "Nombre producto": "43 HUMITA :F",
+    "descripcion grupo": "EMP DE VERDURA FRITAS",
+    "precio": 127
+  },
+  {
+    "idproducto": "5308",
+    "Nombre producto": "41 POPEYE INTEGRAL :F",
+    "descripcion grupo": "EMP DE VERDURA FRITAS",
+    "precio": 127
+  },
+  {
+    "idproducto": "5309",
+    "Nombre producto": "42 PUERROS INTEGRAL :F",
+    "descripcion grupo": "EMP DE VERDURA FRITAS",
+    "precio": 127
+  },
+  {
+    "idproducto": "5202",
+    "Nombre producto": "40 ASADITA :F",
+    "descripcion grupo": "EMP DE VERDURA FRITAS",
+    "precio": 127
+  },
+  {
+    "idproducto": "5203",
+    "Nombre producto": "40 ASADITA INTEGRAL :F",
+    "descripcion grupo": "EMP DE VERDURA FRITAS",
+    "precio": 127
+  },
+  {
+    "idproducto": "0697",
+    "Nombre producto": "45 HONGOS INTEGRAL :H",
+    "descripcion grupo": "EMP DE VERDURA HORNO",
+    "precio": 127
+  },
+  {
+    "idproducto": "0698",
+    "Nombre producto": "43 HUMITA :H",
+    "descripcion grupo": "EMP DE VERDURA HORNO",
+    "precio": 127
+  },
+  {
+    "idproducto": "12699",
+    "Nombre producto": "44 PALMITOS H",
+    "descripcion grupo": "EMP DE VERDURA HORNO",
+    "precio": 127
+  },
+  {
+    "idproducto": "06100",
+    "Nombre producto": "41 POPEYE :H",
+    "descripcion grupo": "EMP DE VERDURA HORNO",
+    "precio": 127
+  },
+  {
+    "idproducto": "06101",
+    "Nombre producto": "41 POPEYE INTEGRAL :H",
+    "descripcion grupo": "EMP DE VERDURA HORNO",
+    "precio": 127
+  },
+  {
+    "idproducto": "06102",
+    "Nombre producto": "42 PUERROS :H",
+    "descripcion grupo": "EMP DE VERDURA HORNO",
+    "precio": 127
+  },
+  {
+    "idproducto": "06103",
+    "Nombre producto": "42 PUERROS INTEGRAL :H",
+    "descripcion grupo": "EMP DE VERDURA HORNO",
+    "precio": 127
+  },
+  {
+    "idproducto": "0692",
+    "Nombre producto": "40 ASADITA :H",
+    "descripcion grupo": "EMP DE VERDURA HORNO",
+    "precio": 127
+  },
+  {
+    "idproducto": "0693",
+    "Nombre producto": "40 ASADITA INTEGRAL :H",
+    "descripcion grupo": "EMP DE VERDURA HORNO",
+    "precio": 127
+  },
+  {
+    "idproducto": "0694",
+    "Nombre producto": "47 CHOPSUEY DE CERDO :H",
+    "descripcion grupo": "EMP DE VERDURA HORNO",
+    "precio": 127
+  },
+  {
+    "idproducto": "0695",
+    "Nombre producto": "46 CHOPSUEY DE POLLO :H",
+    "descripcion grupo": "EMP DE VERDURA HORNO",
+    "precio": 127
+  },
+  {
+    "idproducto": "0696",
+    "Nombre producto": "45 HONGOS :H",
+    "descripcion grupo": "EMP DE VERDURA HORNO",
+    "precio": 127
+  },
+  {
+    "idproducto": "5401",
+    "Nombre producto": "53 ATUN  :F",
+    "descripcion grupo": "EMP DEL MAR FRITAS",
+    "precio": 127
+  },
+  {
+    "idproducto": "5402",
+    "Nombre producto": "51 MARISCOS :F",
+    "descripcion grupo": "EMP DEL MAR FRITAS",
+    "precio": 127
+  },
+  {
+    "idproducto": "5403",
+    "Nombre producto": "52 PESCADO :F",
+    "descripcion grupo": "EMP DEL MAR FRITAS",
+    "precio": 127
+  },
+  {
+    "idproducto": "5404",
+    "Nombre producto": "54 SALMON Y MUZZARELLA :F",
+    "descripcion grupo": "EMP DEL MAR FRITAS",
+    "precio": 127
+  },
+  {
+    "idproducto": "06104",
+    "Nombre producto": "53 ATUN  :H",
+    "descripcion grupo": "EMP DEL MAR HORNO",
+    "precio": 127
+  },
+  {
+    "idproducto": "06105",
+    "Nombre producto": "51 MARISCOS :H",
+    "descripcion grupo": "EMP DEL MAR HORNO",
+    "precio": 127
+  },
+  {
+    "idproducto": "06106",
+    "Nombre producto": "52 PESCADO :H",
+    "descripcion grupo": "EMP DEL MAR HORNO",
+    "precio": 127
+  },
+  {
+    "idproducto": "06107",
+    "Nombre producto": "54 SALMON Y MUZZARELLA :H",
+    "descripcion grupo": "EMP DEL MAR HORNO",
+    "precio": 127
+  },
+  {
+    "idproducto": "5501",
+    "Nombre producto": "66 BANANA/D DE LECHE :F",
+    "descripcion grupo": "EMP DULCES FRITAS",
+    "precio": 127
+  },
+  {
+    "idproducto": "5502",
+    "Nombre producto": "63 D LECHE NUEZ Y CHOCO :F",
+    "descripcion grupo": "EMP DULCES FRITAS",
+    "precio": 127
+  },
+  {
+    "idproducto": "5503",
+    "Nombre producto": "60 DULCE DE LECHE :F",
+    "descripcion grupo": "EMP DULCES FRITAS",
+    "precio": 127
+  },
+  {
+    "idproducto": "5504",
+    "Nombre producto": "62 D DE LECHE Y ALMENDRAS :F",
+    "descripcion grupo": "EMP DULCES FRITAS",
+    "precio": 127
+  },
+  {
+    "idproducto": "5505",
+    "Nombre producto": "61 DULCE DE MEMBRILLO :F",
+    "descripcion grupo": "EMP DULCES FRITAS",
+    "precio": 127
+  },
+  {
+    "idproducto": "5506",
+    "Nombre producto": "68 MANZANA Y PASAS DE UVA :F",
+    "descripcion grupo": "EMP DULCES FRITAS",
+    "precio": 127
+  },
+  {
+    "idproducto": "5507",
+    "Nombre producto": "65 MARTIN FIERRO :F",
+    "descripcion grupo": "EMP DULCES FRITAS",
+    "precio": 127
+  },
+  {
+    "idproducto": "5508",
+    "Nombre producto": "64 RICOTA CON PASAS :F",
+    "descripcion grupo": "EMP DULCES FRITAS",
+    "precio": 127
+  },
+  {
+    "idproducto": "5509",
+    "Nombre producto": "67 MANZANA Y CANELA F",
+    "descripcion grupo": "EMP DULCES FRITAS",
+    "precio": 127
+  },
+  {
+    "idproducto": "55010",
+    "Nombre producto": "D DE LECHE SIN AZUCAR F",
+    "descripcion grupo": "EMP DULCES FRITAS",
+    "precio": 127
+  },
+  {
+    "idproducto": "55011",
+    "Nombre producto": "D DE MEMBRILLO SIN AZUCAR F",
+    "descripcion grupo": "EMP DULCES FRITAS",
+    "precio": 127
+  },
+  {
+    "idproducto": "136117",
+    "Nombre producto": "D DE LECHE SIN AZUCAR",
+    "descripcion grupo": "EMP DULCES HORNO",
+    "precio": 127
+  },
+  {
+    "idproducto": "06110",
+    "Nombre producto": "61 DULCE DE MEMBRILLO :H",
+    "descripcion grupo": "EMP DULCES HORNO",
+    "precio": 127
+  },
+  {
+    "idproducto": "13011",
+    "Nombre producto": "D DE MEMBRILLO SIN AZUCAR",
+    "descripcion grupo": "EMP DULCES HORNO",
+    "precio": 127
+  },
+  {
+    "idproducto": "06108",
+    "Nombre producto": "60 DULCE DE LECHE :H",
+    "descripcion grupo": "EMP DULCES HORNO",
+    "precio": 127
+  },
+  {
+    "idproducto": "06109",
+    "Nombre producto": "66 BANANA C/D DE LECHE :H",
+    "descripcion grupo": "EMP DULCES HORNO",
+    "precio": 127
+  },
+  {
+    "idproducto": "06111",
+    "Nombre producto": "62 D DE LECHE Y  ALMENDRAS :H",
+    "descripcion grupo": "EMP DULCES HORNO",
+    "precio": 127
+  },
+  {
+    "idproducto": "06112",
+    "Nombre producto": "63 D LECHE NUEZ Y CHOCO :H",
+    "descripcion grupo": "EMP DULCES HORNO",
+    "precio": 127
+  },
+  {
+    "idproducto": "06113",
+    "Nombre producto": "67 MANZANA Y CANELA :H",
+    "descripcion grupo": "EMP DULCES HORNO",
+    "precio": 127
+  },
+  {
+    "idproducto": "06114",
+    "Nombre producto": "68 MANZANA Y PASASDE UVA :H",
+    "descripcion grupo": "EMP DULCES HORNO",
+    "precio": 127
+  },
+  {
+    "idproducto": "06115",
+    "Nombre producto": "65 MARTIN FIERRO :H",
+    "descripcion grupo": "EMP DULCES HORNO",
+    "precio": 127
+  },
+  {
+    "idproducto": "06116",
+    "Nombre producto": "64 RICOTA CON PASAS :H",
+    "descripcion grupo": "EMP DULCES HORNO",
+    "precio": 127
+  },
+  {
+    "idproducto": "5602",
+    "Nombre producto": "03 EMP CARNE AL VINO BORGOÑA :F",
+    "descripcion grupo": "EMP GOURMET FRITAS",
+    "precio": 138
+  },
+  {
+    "idproducto": "5603",
+    "Nombre producto": "04 EMP CERDO AGRIDULCE :F",
+    "descripcion grupo": "EMP GOURMET FRITAS",
+    "precio": 138
+  },
+  {
+    "idproducto": "5604",
+    "Nombre producto": "02 EMP CORDERO AL ROMERO :F",
+    "descripcion grupo": "EMP GOURMET FRITAS",
+    "precio": 138
+  },
+  {
+    "idproducto": "5601",
+    "Nombre producto": "01 EMP CAMARONES AL AJILLO :F",
+    "descripcion grupo": "EMP GOURMET FRITAS",
+    "precio": 138
+  },
+  {
+    "idproducto": "06117",
+    "Nombre producto": "01 CAMARONES AL AJILLO :H",
+    "descripcion grupo": "EMP GOURMET HORNO",
+    "precio": 138
+  },
+  {
+    "idproducto": "06118",
+    "Nombre producto": "03 CARNE AL VINO BORGOÑA :H",
+    "descripcion grupo": "EMP GOURMET HORNO",
+    "precio": 138
+  },
+  {
+    "idproducto": "06119",
+    "Nombre producto": "04 CERDO AGRIDULCE :H",
+    "descripcion grupo": "EMP GOURMET HORNO",
+    "precio": 138
+  },
+  {
+    "idproducto": "06120",
+    "Nombre producto": "02 CORDERO AL ROMERO :H",
+    "descripcion grupo": "EMP GOURMET HORNO",
+    "precio": 138
+  },
+  {
+    "idproducto": "5708",
+    "Nombre producto": "CAMARONES MEDIANAS",
+    "descripcion grupo": "EMPANADAS MEDIANAS",
+    "precio": 113
+  },
+  {
+    "idproducto": "5709",
+    "Nombre producto": "POLLO MEDIANAS",
+    "descripcion grupo": "EMPANADAS MEDIANAS",
+    "precio": 113
+  },
+  {
+    "idproducto": "5710",
+    "Nombre producto": "CUATRO QUESOS MEDIANAS",
+    "descripcion grupo": "EMPANADAS MEDIANAS",
+    "precio": 113
+  },
+  {
+    "idproducto": "5702",
+    "Nombre producto": "CRIOLLA MEDIANAS",
+    "descripcion grupo": "EMPANADAS MEDIANAS",
+    "precio": 113
+  },
+  {
+    "idproducto": "5703",
+    "Nombre producto": "POLLO MEDIANAS",
+    "descripcion grupo": "EMPANADAS MEDIANAS",
+    "precio": 113
+  },
+  {
+    "idproducto": "5704",
+    "Nombre producto": "P0PEYE MEDIANAS",
+    "descripcion grupo": "EMPANADAS MEDIANAS",
+    "precio": 113
+  },
+  {
+    "idproducto": "5711",
+    "Nombre producto": "CORDOBESA MEDIANAS",
+    "descripcion grupo": "EMPANADAS MEDIANAS",
+    "precio": 113
+  },
+  {
+    "idproducto": "5701",
+    "Nombre producto": "JAMON Y QUESO MEDIANAS",
+    "descripcion grupo": "EMPANADAS MEDIANAS",
+    "precio": 113
+  },
+  {
+    "idproducto": "5705",
+    "Nombre producto": "MARISCOS MEDIANAS",
+    "descripcion grupo": "EMPANADAS MEDIANAS",
+    "precio": 113
+  },
+  {
+    "idproducto": "5706",
+    "Nombre producto": "D DE LECHE MEDIANAS",
+    "descripcion grupo": "EMPANADAS MEDIANAS",
+    "precio": 113
+  },
+  {
+    "idproducto": "5707",
+    "Nombre producto": "GOURMET MEDIANAS",
+    "descripcion grupo": "EMPANADAS MEDIANAS",
+    "precio": 123
+  },
+  {
+    "idproducto": "4815",
+    "Nombre producto": "EMPÀNADILLA GOURMET",
+    "descripcion grupo": "EMPANADILLAS-COPETIN",
+    "precio": 54
+  },
+  {
+    "idproducto": "4811",
+    "Nombre producto": "EMPANADILLA 4 QUESOS",
+    "descripcion grupo": "EMPANADILLAS-COPETIN",
+    "precio": 50
+  },
+  {
+    "idproducto": "4810",
+    "Nombre producto": "EMPANADILLA ROCKEFORT",
+    "descripcion grupo": "EMPANADILLAS-COPETIN",
+    "precio": 50
+  },
+  {
+    "idproducto": "4801",
+    "Nombre producto": "EMPANADILLA  A.COPETIN",
+    "descripcion grupo": "EMPANADILLAS-COPETIN",
+    "precio": 50
+  },
+  {
+    "idproducto": "4812",
+    "Nombre producto": "EMPANADILLA MALVIN",
+    "descripcion grupo": "EMPANADILLAS-COPETIN",
+    "precio": 50
+  },
+  {
+    "idproducto": "4813",
+    "Nombre producto": "EMPANADILLA POLLO CREMA",
+    "descripcion grupo": "EMPANADILLAS-COPETIN",
+    "precio": 50
+  },
+  {
+    "idproducto": "4814",
+    "Nombre producto": "EMPANADILLA MARISCOS",
+    "descripcion grupo": "EMPANADILLAS-COPETIN",
+    "precio": 50
+  },
+  {
+    "idproducto": "4808",
+    "Nombre producto": "EMPANADILLA OLIVIA",
+    "descripcion grupo": "EMPANADILLAS-COPETIN",
+    "precio": 50
+  },
+  {
+    "idproducto": "4809",
+    "Nombre producto": "EMPANADILLA CEBOLLA Y Q",
+    "descripcion grupo": "EMPANADILLAS-COPETIN",
+    "precio": 50
+  },
+  {
+    "idproducto": "4802",
+    "Nombre producto": "EMPANADILLA DE CARNE",
+    "descripcion grupo": "EMPANADILLAS-COPETIN",
+    "precio": 50
+  },
+  {
+    "idproducto": "4803",
+    "Nombre producto": "EMPANADILLA HUMITA",
+    "descripcion grupo": "EMPANADILLAS-COPETIN",
+    "precio": 50
+  },
+  {
+    "idproducto": "4804",
+    "Nombre producto": "EMPANADILLA DE D. DE LECHE",
+    "descripcion grupo": "EMPANADILLAS-COPETIN",
+    "precio": 50
+  },
+  {
+    "idproducto": "4805",
+    "Nombre producto": "EMPANADILLA CAPRESE",
+    "descripcion grupo": "EMPANADILLAS-COPETIN",
+    "precio": 50
+  },
+  {
+    "idproducto": "4806",
+    "Nombre producto": "EMPANADILLA DE JAMON Y QUESO",
+    "descripcion grupo": "EMPANADILLAS-COPETIN",
+    "precio": 50
+  },
+  {
+    "idproducto": "4807",
+    "Nombre producto": "EMPANADILLA DE POLLO",
+    "descripcion grupo": "EMPANADILLAS-COPETIN",
+    "precio": 50
+  },
+  {
+    "idproducto": "4816",
+    "Nombre producto": "EMPANADILLA CEBOLLA Y QUESO",
+    "descripcion grupo": "EMPANADILLAS-COPETIN",
+    "precio": 50
+  },
+  {
+    "idproducto": "4817",
+    "Nombre producto": "EMPANADILLA POPEYE",
+    "descripcion grupo": "EMPANADILLAS-COPETIN",
+    "precio": 50
+  },
+  {
+    "idproducto": "1922",
+    "Nombre producto": "ENSALADA ESPANIOLA",
+    "descripcion grupo": "ENSALADAS",
+    "precio": 190
+  },
+  {
+    "idproducto": "1923",
+    "Nombre producto": "ENSALADA VERDE",
+    "descripcion grupo": "ENSALADAS",
+    "precio": 160
+  },
+  {
+    "idproducto": "2001",
+    "Nombre producto": "ENS CAPRESSE",
+    "descripcion grupo": "ENSALADAS",
+    "precio": 190
+  },
+  {
+    "idproducto": "2004",
+    "Nombre producto": "ENS CESAR",
+    "descripcion grupo": "ENSALADAS",
+    "precio": 190
+  },
+  {
+    "idproducto": "2007",
+    "Nombre producto": "ENS CRUJIENTE",
+    "descripcion grupo": "ENSALADAS",
+    "precio": 190
+  },
+  {
+    "idproducto": "2006",
+    "Nombre producto": "ENS JULIANA",
+    "descripcion grupo": "ENSALADAS",
+    "precio": 195
+  },
+  {
+    "idproducto": "2002",
+    "Nombre producto": "ENS LA BARCA",
+    "descripcion grupo": "ENSALADAS",
+    "precio": 190
+  },
+  {
+    "idproducto": "2008",
+    "Nombre producto": "ENS MIXTA",
+    "descripcion grupo": "ENSALADAS",
+    "precio": 65
+  },
+  {
+    "idproducto": "2005",
+    "Nombre producto": "ENS PORTO FRIO",
+    "descripcion grupo": "ENSALADAS",
+    "precio": 180
+  },
+  {
+    "idproducto": "2003",
+    "Nombre producto": "ENS TIBIA DE MARISCOS",
+    "descripcion grupo": "ENSALADAS",
+    "precio": 230
+  },
+  {
+    "idproducto": "3310",
+    "Nombre producto": "AROS DE CEBOLLA",
+    "descripcion grupo": "ENTRADAS",
+    "precio": 160
+  },
+  {
+    "idproducto": "3311",
+    "Nombre producto": "BASTONES DE MOZZARELLA",
+    "descripcion grupo": "ENTRADAS",
+    "precio": 180
+  },
+  {
+    "idproducto": "3312",
+    "Nombre producto": "PAPAS FRITAS",
+    "descripcion grupo": "ENTRADAS",
+    "precio": 90
+  },
+  {
+    "idproducto": "3313",
+    "Nombre producto": "PROVLONE A LA TANA",
+    "descripcion grupo": "ENTRADAS",
+    "precio": 180
+  },
+  {
+    "idproducto": "3315",
+    "Nombre producto": "PORCION DE PAPAS FRITAS",
+    "descripcion grupo": "ENTRADAS",
+    "precio": 90
+  },
+  {
+    "idproducto": "1906",
+    "Nombre producto": "CAMARONES AL AJILLO",
+    "descripcion grupo": "ENTRADAS",
+    "precio": 235
+  },
+  {
+    "idproducto": "334014",
+    "Nombre producto": "PORCION DE PURE DE PAPAS",
+    "descripcion grupo": "ENTRADAS",
+    "precio": 70
+  },
+  {
+    "idproducto": "3316",
+    "Nombre producto": "PORCION DE PAPAS PARMENTIER",
+    "descripcion grupo": "ENTRADAS",
+    "precio": 70
+  },
+  {
+    "idproducto": "1903",
+    "Nombre producto": "BROCHETTES 3 CARNES",
+    "descripcion grupo": "ENTRADAS",
+    "precio": 210
+  },
+  {
+    "idproducto": "1907",
+    "Nombre producto": "BRUSCHETTA",
+    "descripcion grupo": "ENTRADAS",
+    "precio": 155
+  },
+  {
+    "idproducto": "1605",
+    "Nombre producto": "GRAMAJO LA BARCA",
+    "descripcion grupo": "ENTRADAS",
+    "precio": 180
+  },
+  {
+    "idproducto": "1902",
+    "Nombre producto": "HONGOS PORTOBELOS RELLENOS",
+    "descripcion grupo": "ENTRADAS",
+    "precio": 135
+  },
+  {
+    "idproducto": "1904",
+    "Nombre producto": "INVOLTINI DE BERENJENA",
+    "descripcion grupo": "ENTRADAS",
+    "precio": 110
+  },
+  {
+    "idproducto": "1901",
+    "Nombre producto": "MOZZARELLA EN CARROZA",
+    "descripcion grupo": "ENTRADAS",
+    "precio": 130
+  },
+  {
+    "idproducto": "1908",
+    "Nombre producto": "QUESADILLA",
+    "descripcion grupo": "ENTRADAS",
+    "precio": 260
+  },
+  {
+    "idproducto": "4013",
+    "Nombre producto": "PAPAS FRITAS CON SALSA",
+    "descripcion grupo": "ENTRADAS",
+    "precio": 120
+  },
+  {
+    "idproducto": "1917",
+    "Nombre producto": "SOPA",
+    "descripcion grupo": "ENTRADAS",
+    "precio": 65
+  },
+  {
+    "idproducto": "2801",
+    "Nombre producto": "MENU DIA DEL PADRE",
+    "descripcion grupo": "MENU EJECUTIVO",
+    "precio": 325
+  },
+  {
+    "idproducto": "2804",
+    "Nombre producto": "MENU DOMINGO",
+    "descripcion grupo": "MENU EJECUTIVO",
+    "precio": 225
+  },
+  {
+    "idproducto": "2814",
+    "Nombre producto": "MENU EJECUTIVO EXPRESS",
+    "descripcion grupo": "MENU EJECUTIVO",
+    "precio": 255
+  },
+  {
+    "idproducto": "2815",
+    "Nombre producto": "MENU EJECUTIVO",
+    "descripcion grupo": "MENU EJECUTIVO",
+    "precio": 285
+  },
+  {
+    "idproducto": "2901",
+    "Nombre producto": "MENU INFANTIL 1",
+    "descripcion grupo": "MENU INFANTIL",
+    "precio": 150
+  },
+  {
+    "idproducto": "2902",
+    "Nombre producto": "MENU INFANTIL 2",
+    "descripcion grupo": "MENU INFANTIL",
+    "precio": 170
+  },
+  {
+    "idproducto": "2904",
+    "Nombre producto": "CUPONERA TAMAÑO 2",
+    "descripcion grupo": "MENU INFANTIL",
+    "precio": 1500
+  },
+  {
+    "idproducto": "2903",
+    "Nombre producto": "CUPONERA TAMAÑO 1",
+    "descripcion grupo": "MENU INFANTIL",
+    "precio": 1300
+  },
+  {
+    "idproducto": "3416",
+    "Nombre producto": "ÑOQUIS DE ESPINACA",
+    "descripcion grupo": "PASTA CRUDA",
+    "precio": 430
+  },
+  {
+    "idproducto": "34017",
+    "Nombre producto": "TALLARINES INTEGRALES",
+    "descripcion grupo": "PASTA CRUDA",
+    "precio": 430
+  },
+  {
+    "idproducto": "3402",
+    "Nombre producto": "TAGLIATELLE X PORCION",
+    "descripcion grupo": "PASTA CRUDA",
+    "precio": 90
+  },
+  {
+    "idproducto": "3415",
+    "Nombre producto": "AGNOLOTIS JAMON Y MZA",
+    "descripcion grupo": "PASTA CRUDA",
+    "precio": 790
+  },
+  {
+    "idproducto": "3410",
+    "Nombre producto": "TALLLARINES AL HUEVO",
+    "descripcion grupo": "PASTA CRUDA",
+    "precio": 380
+  },
+  {
+    "idproducto": "3411",
+    "Nombre producto": "TALLARINES DE ALBAHACA",
+    "descripcion grupo": "PASTA CRUDA",
+    "precio": 430
+  },
+  {
+    "idproducto": "3412",
+    "Nombre producto": "TALLARINES DE ESPINACA",
+    "descripcion grupo": "PASTA CRUDA",
+    "precio": 410
+  },
+  {
+    "idproducto": "3413",
+    "Nombre producto": "TALLARINES DE MORRON",
+    "descripcion grupo": "PASTA CRUDA",
+    "precio": 430
+  },
+  {
+    "idproducto": "3414",
+    "Nombre producto": "TIRABUZONES",
+    "descripcion grupo": "PASTA CRUDA",
+    "precio": 380
+  },
+  {
+    "idproducto": "3401",
+    "Nombre producto": "FUCILES",
+    "descripcion grupo": "PASTA CRUDA",
+    "precio": 380
+  },
+  {
+    "idproducto": "3403",
+    "Nombre producto": "ÑOQUIS DE CALABAZA",
+    "descripcion grupo": "PASTA CRUDA",
+    "precio": 430
+  },
+  {
+    "idproducto": "3404",
+    "Nombre producto": "PAPARDELE X PORCION",
+    "descripcion grupo": "PASTA CRUDA",
+    "precio": 90
+  },
+  {
+    "idproducto": "3405",
+    "Nombre producto": "ÑOQUIS 3 SABORES",
+    "descripcion grupo": "PASTA CRUDA",
+    "precio": 430
+  },
+  {
+    "idproducto": "3406",
+    "Nombre producto": "ÑOQUIS DE MORRON",
+    "descripcion grupo": "PASTA CRUDA",
+    "precio": 430
+  },
+  {
+    "idproducto": "3407",
+    "Nombre producto": "ÑOQUIS DE PAPA",
+    "descripcion grupo": "PASTA CRUDA",
+    "precio": 407
+  },
+  {
+    "idproducto": "3408",
+    "Nombre producto": "MALFATTI -RICOTTA Y ALBAHACA",
+    "descripcion grupo": "PASTA CRUDA",
+    "precio": 430
+  },
+  {
+    "idproducto": "3409",
+    "Nombre producto": "TALLARINES 3 GUSTOS",
+    "descripcion grupo": "PASTA CRUDA",
+    "precio": 430
+  },
+  {
+    "idproducto": "3549",
+    "Nombre producto": "RAVIOLONES CAPRESE",
+    "descripcion grupo": "PASTA CRUDA RELLENA",
+    "precio": 790
+  },
+  {
+    "idproducto": "3550",
+    "Nombre producto": "RAVIOLONES CAPRESE",
+    "descripcion grupo": "PASTA CRUDA RELLENA",
+    "precio": 790
+  },
+  {
+    "idproducto": "3501",
+    "Nombre producto": "AGNOLOTIS JAMON Y MUZZARELLA",
+    "descripcion grupo": "PASTA CRUDA RELLENA",
+    "precio": 790
+  },
+  {
+    "idproducto": "3511",
+    "Nombre producto": "RAVIOLES DE VERDURA X100",
+    "descripcion grupo": "PASTA CRUDA RELLENA",
+    "precio": 380
+  },
+  {
+    "idproducto": "3512",
+    "Nombre producto": "RAVIOLES DE JAMON Y POLLO X100",
+    "descripcion grupo": "PASTA CRUDA RELLENA",
+    "precio": 380
+  },
+  {
+    "idproducto": "3514",
+    "Nombre producto": "RAVIOLONES DE CALABAZA",
+    "descripcion grupo": "PASTA CRUDA RELLENA",
+    "precio": 790
+  },
+  {
+    "idproducto": "3515",
+    "Nombre producto": "RAVIOLONES DE JAMON Y MUZZARELLA",
+    "descripcion grupo": "PASTA CRUDA RELLENA",
+    "precio": 790
+  },
+  {
+    "idproducto": "3516",
+    "Nombre producto": "RAVIOLONES DE POLLO Y MUZZARELLA",
+    "descripcion grupo": "PASTA CRUDA RELLENA",
+    "precio": 790
+  },
+  {
+    "idproducto": "3517",
+    "Nombre producto": "RAVIOLONES UNIDAD",
+    "descripcion grupo": "PASTA CRUDA RELLENA",
+    "precio": 22.5
+  },
+  {
+    "idproducto": "3518",
+    "Nombre producto": "RAVIOLONES DE VERDURA MASA REMOLACHA",
+    "descripcion grupo": "PASTA CRUDA RELLENA",
+    "precio": 790
+  },
+  {
+    "idproducto": "3519",
+    "Nombre producto": "ROMANITOS DE JAMON Y MUZZARELLA",
+    "descripcion grupo": "PASTA CRUDA RELLENA",
+    "precio": 790
+  },
+  {
+    "idproducto": "3520",
+    "Nombre producto": "ROMANITOS UNIDAD",
+    "descripcion grupo": "PASTA CRUDA RELLENA",
+    "precio": 25.3
+  },
+  {
+    "idproducto": "3521",
+    "Nombre producto": "SORRENTINOS DE JAMON Y MUZZARELLA",
+    "descripcion grupo": "PASTA CRUDA RELLENA",
+    "precio": 790
+  },
+  {
+    "idproducto": "3522",
+    "Nombre producto": "SORRENTINOS DE MARISCOS",
+    "descripcion grupo": "PASTA CRUDA RELLENA",
+    "precio": 830
+  },
+  {
+    "idproducto": "3523",
+    "Nombre producto": "SORRENTINOS DE RICOTTA Y NUEZ",
+    "descripcion grupo": "PASTA CRUDA RELLENA",
+    "precio": 790
+  },
+  {
+    "idproducto": "3524",
+    "Nombre producto": "SORRENTINOS DE SALMON Y MUZZARELLA",
+    "descripcion grupo": "PASTA CRUDA RELLENA",
+    "precio": 830
+  },
+  {
+    "idproducto": "3525",
+    "Nombre producto": "SORRENTINOS UNIDAD",
+    "descripcion grupo": "PASTA CRUDA RELLENA",
+    "precio": 37
+  },
+  {
+    "idproducto": "3526",
+    "Nombre producto": "TORTELINES",
+    "descripcion grupo": "PASTA CRUDA RELLENA",
+    "precio": 610
+  },
+  {
+    "idproducto": "3504",
+    "Nombre producto": "CAPELETIS DE POLLO",
+    "descripcion grupo": "PASTA CRUDA RELLENA",
+    "precio": 790
+  },
+  {
+    "idproducto": "3505",
+    "Nombre producto": "CAPELETIS UNIDAD",
+    "descripcion grupo": "PASTA CRUDA RELLENA",
+    "precio": 7
+  },
+  {
+    "idproducto": "3506",
+    "Nombre producto": "CAPELETIS DE VERDURA",
+    "descripcion grupo": "PASTA CRUDA RELLENA",
+    "precio": 790
+  },
+  {
+    "idproducto": "3507",
+    "Nombre producto": "CAPELONES DE RICOTA Y ESPINACA",
+    "descripcion grupo": "PASTA CRUDA RELLENA",
+    "precio": 790
+  },
+  {
+    "idproducto": "3508",
+    "Nombre producto": "RAVIOLONES DE CERDO BRASEADO",
+    "descripcion grupo": "PASTA CRUDA RELLENA",
+    "precio": 790
+  },
+  {
+    "idproducto": "3509",
+    "Nombre producto": "RAVIOLES 4 QUESOS X100",
+    "descripcion grupo": "PASTA CRUDA RELLENA",
+    "precio": 380
+  },
+  {
+    "idproducto": "3510",
+    "Nombre producto": "RAVIOLES DE RICOTTA X100",
+    "descripcion grupo": "PASTA CRUDA RELLENA",
+    "precio": 380
+  },
+  {
+    "idproducto": "3513",
+    "Nombre producto": "RAVIOLES DE SALMON Y MUZZARELLA",
+    "descripcion grupo": "PASTA CRUDA RELLENA",
+    "precio": 440
+  },
+  {
+    "idproducto": "35051",
+    "Nombre producto": "AGNOLOTIS R Y NUEZ",
+    "descripcion grupo": "PASTA CRUDA RELLENA",
+    "precio": 790
+  },
+  {
+    "idproducto": "59012",
+    "Nombre producto": "ÑOQUIS DE PAPA Y ESPINACA",
+    "descripcion grupo": "PASTA PREPARADA",
+    "precio": 330
+  },
+  {
+    "idproducto": "59013",
+    "Nombre producto": "ÑOQUIS DE PAPA Y MORRON",
+    "descripcion grupo": "PASTA PREPARADA",
+    "precio": 330
+  },
+  {
+    "idproducto": "59014",
+    "Nombre producto": "MALFATTI DE RICOTTA Y ALBAHACA",
+    "descripcion grupo": "PASTA PREPARADA",
+    "precio": 330
+  },
+  {
+    "idproducto": "59015",
+    "Nombre producto": "ÑOQUIS DE PAPA Y CALLABAZA",
+    "descripcion grupo": "PASTA PREPARADA",
+    "precio": 330
+  },
+  {
+    "idproducto": "59016",
+    "Nombre producto": "ÑOQUINI CON PAPA",
+    "descripcion grupo": "PASTA PREPARADA",
+    "precio": 330
+  },
+  {
+    "idproducto": "59017",
+    "Nombre producto": "ÑOQUIS",
+    "descripcion grupo": "PASTA PREPARADA",
+    "precio": 330
+  },
+  {
+    "idproducto": "59019",
+    "Nombre producto": "CAPALETIS DE POLLO",
+    "descripcion grupo": "PASTA PREPARADA",
+    "precio": 365
+  },
+  {
+    "idproducto": "59021",
+    "Nombre producto": "ROMANITOS DE JAMON Y MUZZA",
+    "descripcion grupo": "PASTA PREPARADA",
+    "precio": 365
+  },
+  {
+    "idproducto": "59022",
+    "Nombre producto": "ROMANITOS 1 KILO",
+    "descripcion grupo": "PASTA PREPARADA",
+    "precio": 740
+  },
+  {
+    "idproducto": "59023",
+    "Nombre producto": "ROMANITOS",
+    "descripcion grupo": "PASTA PREPARADA",
+    "precio": 365
+  },
+  {
+    "idproducto": "59024",
+    "Nombre producto": "PORCION LASAGNA DE CARNE",
+    "descripcion grupo": "PASTA PREPARADA",
+    "precio": 472
+  },
+  {
+    "idproducto": "59025",
+    "Nombre producto": "PORCION LASAGNA DE POLLO",
+    "descripcion grupo": "PASTA PREPARADA",
+    "precio": 472
+  },
+  {
+    "idproducto": "59026",
+    "Nombre producto": "PORCION LASAGNA DE VERDURA",
+    "descripcion grupo": "PASTA PREPARADA",
+    "precio": 472
+  },
+  {
+    "idproducto": "59042",
+    "Nombre producto": "TAGLIATELLE",
+    "descripcion grupo": "PASTA PREPARADA",
+    "precio": 335
+  },
+  {
+    "idproducto": "59043",
+    "Nombre producto": "FUSILES",
+    "descripcion grupo": "PASTA PREPARADA",
+    "precio": 330
+  },
+  {
+    "idproducto": "59044",
+    "Nombre producto": "TIRABUZONES AL HUEVO",
+    "descripcion grupo": "PASTA PREPARADA",
+    "precio": 330
+  },
+  {
+    "idproducto": "59045",
+    "Nombre producto": "TORTELINES DE CARNE",
+    "descripcion grupo": "PASTA PREPARADA",
+    "precio": 335
+  },
+  {
+    "idproducto": "59052",
+    "Nombre producto": "ROMANITOS DE RICOTTA",
+    "descripcion grupo": "PASTA PREPARADA",
+    "precio": 365
+  },
+  {
+    "idproducto": "59053",
+    "Nombre producto": "CAPELETIS",
+    "descripcion grupo": "PASTA PREPARADA",
+    "precio": 365
+  },
+  {
+    "idproducto": "59054",
+    "Nombre producto": "LASAGNA PORCION",
+    "descripcion grupo": "PASTA PREPARADA",
+    "precio": 472
+  },
+  {
+    "idproducto": "59055",
+    "Nombre producto": "CANELONES PORCION",
+    "descripcion grupo": "PASTA PREPARADA",
+    "precio": 410
+  },
+  {
+    "idproducto": "59027",
+    "Nombre producto": "PORCION LASAGNA DE JAMON Y CHOCLO",
+    "descripcion grupo": "PASTA PREPARADA",
+    "precio": 472
+  },
+  {
+    "idproducto": "59028",
+    "Nombre producto": "PORCION LASAGNA COMBINADA",
+    "descripcion grupo": "PASTA PREPARADA",
+    "precio": 472
+  },
+  {
+    "idproducto": "59029",
+    "Nombre producto": "LASAGNA KILO",
+    "descripcion grupo": "PASTA PREPARADA",
+    "precio": 790
+  },
+  {
+    "idproducto": "59030",
+    "Nombre producto": "PORCION CANELONES DE CARNE",
+    "descripcion grupo": "PASTA PREPARADA",
+    "precio": 410
+  },
+  {
+    "idproducto": "59031",
+    "Nombre producto": "PORCION CANELONES DE POLLO",
+    "descripcion grupo": "PASTA PREPARADA",
+    "precio": 410
+  },
+  {
+    "idproducto": "59032",
+    "Nombre producto": "PORCION CANELONES DE VERDURA",
+    "descripcion grupo": "PASTA PREPARADA",
+    "precio": 410
+  },
+  {
+    "idproducto": "59033",
+    "Nombre producto": "PORCION CANELONES DE JAMON Y CHOCLO",
+    "descripcion grupo": "PASTA PREPARADA",
+    "precio": 410
+  },
+  {
+    "idproducto": "59034",
+    "Nombre producto": "PORCION CANELONES COMBINADO",
+    "descripcion grupo": "PASTA PREPARADA",
+    "precio": 410
+  },
+  {
+    "idproducto": "59036",
+    "Nombre producto": "TALLARINES AL HUEVO",
+    "descripcion grupo": "PASTA PREPARADA",
+    "precio": 335
+  },
+  {
+    "idproducto": "59037",
+    "Nombre producto": "TALLARINES DE ESPINACA",
+    "descripcion grupo": "PASTA PREPARADA",
+    "precio": 335
+  },
+  {
+    "idproducto": "59038",
+    "Nombre producto": "TALLARINES DE MORRON",
+    "descripcion grupo": "PASTA PREPARADA",
+    "precio": 335
+  },
+  {
+    "idproducto": "59039",
+    "Nombre producto": "TALLARINES DE ALBAHACA",
+    "descripcion grupo": "PASTA PREPARADA",
+    "precio": 335
+  },
+  {
+    "idproducto": "59040",
+    "Nombre producto": "TALLARINES",
+    "descripcion grupo": "PASTA PREPARADA",
+    "precio": 335
+  },
+  {
+    "idproducto": "59041",
+    "Nombre producto": "PAPARDELLE",
+    "descripcion grupo": "PASTA PREPARADA",
+    "precio": 330
+  },
+  {
+    "idproducto": "59020",
+    "Nombre producto": "CAPELETIS DE VERDURA",
+    "descripcion grupo": "PASTA PREPARADA",
+    "precio": 365
+  },
+  {
+    "idproducto": "59035",
+    "Nombre producto": "CANELONES KILO",
+    "descripcion grupo": "PASTA PREPARADA",
+    "precio": 700
+  },
+  {
+    "idproducto": "59003",
+    "Nombre producto": "SORRENTINOS CAPRESSE",
+    "descripcion grupo": "PASTA PREPARADA",
+    "precio": 365
+  },
+  {
+    "idproducto": "59051",
+    "Nombre producto": "RAVIOLES CUATRO QUESOS",
+    "descripcion grupo": "PASTA PREPARADA",
+    "precio": 335
+  },
+  {
+    "idproducto": "59006",
+    "Nombre producto": "RAVIOLONES DE CALABAZA Y QUESO",
+    "descripcion grupo": "PASTA PREPARADA",
+    "precio": 365
+  },
+  {
+    "idproducto": "59007",
+    "Nombre producto": "RAVIOLONES DE VERDURA",
+    "descripcion grupo": "PASTA PREPARADA",
+    "precio": 365
+  },
+  {
+    "idproducto": "59008",
+    "Nombre producto": "RAVIOLONES DE CERDO BRACEADO",
+    "descripcion grupo": "PASTA PREPARADA",
+    "precio": 365
+  },
+  {
+    "idproducto": "59009",
+    "Nombre producto": "RAVIOLONES DE BONIATOS",
+    "descripcion grupo": "PASTA PREPARADA",
+    "precio": 365
+  },
+  {
+    "idproducto": "59010",
+    "Nombre producto": "RAVIOLONES",
+    "descripcion grupo": "PASTA PREPARADA",
+    "precio": 365
+  },
+  {
+    "idproducto": "59011",
+    "Nombre producto": "ÑOQUIS CON PAPA",
+    "descripcion grupo": "PASTA PREPARADA",
+    "precio": 330
+  },
+  {
+    "idproducto": "59046",
+    "Nombre producto": "TIRABUZONES DE ESPINACA",
+    "descripcion grupo": "PASTA PREPARADA",
+    "precio": 330
+  },
+  {
+    "idproducto": "59047",
+    "Nombre producto": "TIRABUZONES KILO",
+    "descripcion grupo": "PASTA PREPARADA",
+    "precio": 360
+  },
+  {
+    "idproducto": "59048",
+    "Nombre producto": "RAVIOLES DE VERDURA",
+    "descripcion grupo": "PASTA PREPARADA",
+    "precio": 335
+  },
+  {
+    "idproducto": "59049",
+    "Nombre producto": "RAVIOLES DE JAMON Y QUESO",
+    "descripcion grupo": "PASTA PREPARADA",
+    "precio": 335
+  },
+  {
+    "idproducto": "59050",
+    "Nombre producto": "RAVIOLES DE RICOTTA",
+    "descripcion grupo": "PASTA PREPARADA",
+    "precio": 335
+  },
+  {
+    "idproducto": "59001",
+    "Nombre producto": "SORRENTINOS JAMON Y MUZZA",
+    "descripcion grupo": "PASTA PREPARADA",
+    "precio": 365
+  },
+  {
+    "idproducto": "59002",
+    "Nombre producto": "SORRENTINOS RICOTA Y NUEZ",
+    "descripcion grupo": "PASTA PREPARADA",
+    "precio": 365
+  },
+  {
+    "idproducto": "59004",
+    "Nombre producto": "SORRENTINOS SALMON Y MUZZA",
+    "descripcion grupo": "PASTA PREPARADA",
+    "precio": 365
+  },
+  {
+    "idproducto": "59005",
+    "Nombre producto": "SORRENTINOS",
+    "descripcion grupo": "PASTA PREPARADA",
+    "precio": 365
+  },
+  {
+    "idproducto": "2062",
+    "Nombre producto": "PINITOS DE POLLO/TUCO DE POLLO",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 405
+  },
+  {
+    "idproducto": "2063",
+    "Nombre producto": "PINITOS DE VERDURA/4 QUESOS",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 440
+  },
+  {
+    "idproducto": "2064",
+    "Nombre producto": "PINITOS DE VERDURA/ACEITE",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 365
+  },
+  {
+    "idproducto": "2065",
+    "Nombre producto": "PINITOS DE VERDURA/CARUSSO",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 440
+  },
+  {
+    "idproducto": "2066",
+    "Nombre producto": "PINITOS DE VERDURA/CRIOLLA",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 405
+  },
+  {
+    "idproducto": "20234",
+    "Nombre producto": "ROMANITOS C/SALSA ROSA",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 460
+  },
+  {
+    "idproducto": "20252",
+    "Nombre producto": "RAVIOLONES CALA C/TUCO CARNE",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 430
+  },
+  {
+    "idproducto": "20253",
+    "Nombre producto": "SORRENTINOS R Y N C/ 4 QUESOS",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 460
+  },
+  {
+    "idproducto": "20254",
+    "Nombre producto": "ÑOQUIS C/ROSA",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 390
+  },
+  {
+    "idproducto": "20237",
+    "Nombre producto": "CAPELETIS CON TUCO POLLO",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 430
+  },
+  {
+    "idproducto": "20238",
+    "Nombre producto": "CAPELETIS CON CUATRO QUESOS",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 460
+  },
+  {
+    "idproducto": "20239",
+    "Nombre producto": "RAVIOLONES CALA C/CARUSO",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 460
+  },
+  {
+    "idproducto": "20202",
+    "Nombre producto": "LASAGNA POLLO PORCION HORNO",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 432
+  },
+  {
+    "idproducto": "20203",
+    "Nombre producto": "LASAGNA POLLO KILO MICRO",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 720
+  },
+  {
+    "idproducto": "20204",
+    "Nombre producto": "LASAGNA VERDURA PORCION HORNO",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 432
+  },
+  {
+    "idproducto": "2073",
+    "Nombre producto": "RAVIOLES 4 QUESOS/ROSA",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 390
+  },
+  {
+    "idproducto": "2074",
+    "Nombre producto": "RAVIOLES 4 QUESOS/ACEITE",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 335
+  },
+  {
+    "idproducto": "2075",
+    "Nombre producto": "RAVIOLES 4 QUESOS/CARUSSO",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 390
+  },
+  {
+    "idproducto": "2077",
+    "Nombre producto": "RAVIOLES 4 QUESOS/MANTECA",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 335
+  },
+  {
+    "idproducto": "2078",
+    "Nombre producto": "RAVIOLES 4 QUESOS/PESTO",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 365
+  },
+  {
+    "idproducto": "2079",
+    "Nombre producto": "RAVIOLES 4 QUESOS/POMAROLA",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 365
+  },
+  {
+    "idproducto": "2080",
+    "Nombre producto": "RAVIOLES 4 QUESOS/ROSA",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 390
+  },
+  {
+    "idproducto": "2081",
+    "Nombre producto": "RAVIOLES 4 QUESOS/SALSA 4 QUESOS",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 390
+  },
+  {
+    "idproducto": "2082",
+    "Nombre producto": "RAVIOLES 4 QUESOS/TUCO CARNE",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 365
+  },
+  {
+    "idproducto": "2083",
+    "Nombre producto": "RAVIOLES 4 QUESOS/TUCO POLLO",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 365
+  },
+  {
+    "idproducto": "2084",
+    "Nombre producto": "RAVIOLES JAM Y POLLO/4 QUESOS",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 390
+  },
+  {
+    "idproducto": "2085",
+    "Nombre producto": "RAVIOLES JAM Y POLLO/ACEITE",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 335
+  },
+  {
+    "idproducto": "2086",
+    "Nombre producto": "RAVIOLES JAM Y POLLO/CARUSSO",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 390
+  },
+  {
+    "idproducto": "2087",
+    "Nombre producto": "RAVIOLES JAM Y POLLO/CRIOLLA",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 365
+  },
+  {
+    "idproducto": "20206",
+    "Nombre producto": "LASAGNA VERDURA KILO HORNO",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 720
+  },
+  {
+    "idproducto": "20207",
+    "Nombre producto": "LASAGNA VERDURA KILO MICRO",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 720
+  },
+  {
+    "idproducto": "20208",
+    "Nombre producto": "LASAGNA CHOCLO PORCION HORNO",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 432
+  },
+  {
+    "idproducto": "2088",
+    "Nombre producto": "RAVIOLES JAM Y POLLO/MANTECA",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 335
+  },
+  {
+    "idproducto": "2090",
+    "Nombre producto": "RAVIOLES JAM Y POLLO/POMAROLA",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 365
+  },
+  {
+    "idproducto": "2091",
+    "Nombre producto": "RAVIOLES JAM Y POLLO/ROSA",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 390
+  },
+  {
+    "idproducto": "2092",
+    "Nombre producto": "RAVIOLES JAM Y POLLO/TUCO DE CARNE",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 365
+  },
+  {
+    "idproducto": "2093",
+    "Nombre producto": "RAVIOLES JAM Y POLLO/TUCO DE POLLO",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 365
+  },
+  {
+    "idproducto": "2094",
+    "Nombre producto": "RAVIOLES RICOTA/ROSA",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 390
+  },
+  {
+    "idproducto": "2095",
+    "Nombre producto": "RAVIOLES RICOTA/4 QUESOS",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 390
+  },
+  {
+    "idproducto": "2096",
+    "Nombre producto": "RAVIOLES RICOTA/ACEITE",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 335
+  },
+  {
+    "idproducto": "2097",
+    "Nombre producto": "RAVIOLES RICOTA/CARUSSO",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 390
+  },
+  {
+    "idproducto": "2098",
+    "Nombre producto": "RAVIOLES RICOTA/CRIOLLA",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 365
+  },
+  {
+    "idproducto": "2099",
+    "Nombre producto": "RAVIOLES RICOTA/MANTECA",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 335
+  },
+  {
+    "idproducto": "20100",
+    "Nombre producto": "RAVIOLES RICOTA/PESTO",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 365
+  },
+  {
+    "idproducto": "20101",
+    "Nombre producto": "RAVIOLES RICOTA/TUCO DE CARNE",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 365
+  },
+  {
+    "idproducto": "20102",
+    "Nombre producto": "RAVIOLES RICOTA/TUCO DE POLLO",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 365
+  },
+  {
+    "idproducto": "20103",
+    "Nombre producto": "RAVIOLES SALMON Y MUZZA/ROSA",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 390
+  },
+  {
+    "idproducto": "20210",
+    "Nombre producto": "LASAGNA CHOCLO KILO HORNO",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 720
+  },
+  {
+    "idproducto": "20212",
+    "Nombre producto": "LASAGNA COMBINADA PORCION HORNO",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 432
+  },
+  {
+    "idproducto": "20104",
+    "Nombre producto": "RAVIOLES VERDURA/4 QUESOS",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 390
+  },
+  {
+    "idproducto": "20105",
+    "Nombre producto": "RAVIOLES VERDURA/ACEITE",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 335
+  },
+  {
+    "idproducto": "20106",
+    "Nombre producto": "RAVIOLES VERDURA/CARUSSO",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 390
+  },
+  {
+    "idproducto": "20107",
+    "Nombre producto": "RAVIOLES VERDURA/MANTECA",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 335
+  },
+  {
+    "idproducto": "20108",
+    "Nombre producto": "RAVIOLES VERDURA/PESTO",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 365
+  },
+  {
+    "idproducto": "20109",
+    "Nombre producto": "RAVIOLES VERDURA/POMAROLA",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 365
+  },
+  {
+    "idproducto": "20110",
+    "Nombre producto": "RAVIOLES VERDURA/ROSA",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 390
+  },
+  {
+    "idproducto": "20111",
+    "Nombre producto": "RAVIOLES VERDURA/TUCO CARNE",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 365
+  },
+  {
+    "idproducto": "20112",
+    "Nombre producto": "RAVIOLES VERDURA/TUCO DE POLLO",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 365
+  },
+  {
+    "idproducto": "20113",
+    "Nombre producto": "RAVIOLONES CALABAZA/ROSA",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 460
+  },
+  {
+    "idproducto": "20114",
+    "Nombre producto": "RAVIOLONES JAM Y MUZZA/ROSA",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 460
+  },
+  {
+    "idproducto": "20115",
+    "Nombre producto": "RAVIOLONES P Y MUZZA/ROSA",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 460
+  },
+  {
+    "idproducto": "20116",
+    "Nombre producto": "RAVIOLONES R Y ESPINACA/ROSA",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 440
+  },
+  {
+    "idproducto": "20118",
+    "Nombre producto": "SORRENTINO JAM Y MOZZA/TUCO POLLO",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 430
+  },
+  {
+    "idproducto": "20119",
+    "Nombre producto": "SORRENTINOS JAM Y MOZZA/POMAROLLA",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 430
+  },
+  {
+    "idproducto": "20120",
+    "Nombre producto": "SORRENTINOS JAM Y MOZZA/ROSA",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 460
+  },
+  {
+    "idproducto": "20121",
+    "Nombre producto": "SORRENTINOS JAM Y MOZZA/4 QUESOS",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 460
+  },
+  {
+    "idproducto": "20122",
+    "Nombre producto": "SORRENTINOS JAM Y MOZZA/ACEITE",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 390
+  },
+  {
+    "idproducto": "20123",
+    "Nombre producto": "SORRENTINOS JAM Y MOZZA/CARUSSO",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 460
+  },
+  {
+    "idproducto": "20124",
+    "Nombre producto": "SORRENTINOS JAM Y MOZZA/CRIOLLA",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 430
+  },
+  {
+    "idproducto": "20125",
+    "Nombre producto": "SORRENTINOS JAM Y MOZZA/MANTECA",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 390
+  },
+  {
+    "idproducto": "20186",
+    "Nombre producto": "CANELONES POLLO KILO MICRO",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 654
+  },
+  {
+    "idproducto": "20187",
+    "Nombre producto": "CANELONES VERDURA PORCION HORNO",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 390
+  },
+  {
+    "idproducto": "20188",
+    "Nombre producto": "CANELONES VERDURA PORCION MICRO",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 390
+  },
+  {
+    "idproducto": "20126",
+    "Nombre producto": "SORRENTINOS JAM Y MOZZA/PESTO",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 430
+  },
+  {
+    "idproducto": "20134",
+    "Nombre producto": "SORRENTINOS JAM Y MOZZA/TUCO CARNE",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 430
+  },
+  {
+    "idproducto": "20136",
+    "Nombre producto": "SORRENTINOS R Y NUEZ/ROSA",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 440
+  },
+  {
+    "idproducto": "20137",
+    "Nombre producto": "SORRENTINOS SALMON Y MOZZA/ROSA",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 440
+  },
+  {
+    "idproducto": "20138",
+    "Nombre producto": "TALLARINES 3 GUSTOS/4QUESOS",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 390
+  },
+  {
+    "idproducto": "20139",
+    "Nombre producto": "TALLARINES 3 GUSTOS/CARUSSO",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 390
+  },
+  {
+    "idproducto": "20140",
+    "Nombre producto": "TALLARINES 3 GUSTOS/CRIOLLA",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 335
+  },
+  {
+    "idproducto": "20141",
+    "Nombre producto": "TALLARINES 3 GUSTOS/MANTECA",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 335
+  },
+  {
+    "idproducto": "20142",
+    "Nombre producto": "TALLARINES 3 GUSTOS/PESTO",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 365
+  },
+  {
+    "idproducto": "20143",
+    "Nombre producto": "TALLARINES 3 GUSTOS/POMAROLLA",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 365
+  },
+  {
+    "idproducto": "20144",
+    "Nombre producto": "TALLARINES 3 GUSTOS/ROSA",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 390
+  },
+  {
+    "idproducto": "20145",
+    "Nombre producto": "TALLARINES 3 GUSTOS/TUCO CARNE",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 365
+  },
+  {
+    "idproducto": "20146",
+    "Nombre producto": "TALLARINES 3 GUSTOS/TUCO POLLO",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 365
+  },
+  {
+    "idproducto": "20147",
+    "Nombre producto": "TALLARINES AL HUEVO",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 340
+  },
+  {
+    "idproducto": "20148",
+    "Nombre producto": "TALLARINES AL HUEVO/4 QUESOS",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 390
+  },
+  {
+    "idproducto": "20216",
+    "Nombre producto": "RAVIOLONES CALABAZA CON ACEITE",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 390
+  },
+  {
+    "idproducto": "20149",
+    "Nombre producto": "TALLARINES AL HUEVO/ACEITE",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 330
+  },
+  {
+    "idproducto": "20150",
+    "Nombre producto": "TALLARINES AL HUEVO/CARUSSO",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 390
+  },
+  {
+    "idproducto": "20151",
+    "Nombre producto": "TALLARINES AL HUEVO/CRIOLLA",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 365
+  },
+  {
+    "idproducto": "20152",
+    "Nombre producto": "TALLARINES AL HUEVO/MANTECA",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 330
+  },
+  {
+    "idproducto": "20153",
+    "Nombre producto": "TALLARINES AL HUEVO/PESTO",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 365
+  },
+  {
+    "idproducto": "20154",
+    "Nombre producto": "TALLARINES AL HUEVO/POMAROLLA",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 365
+  },
+  {
+    "idproducto": "20155",
+    "Nombre producto": "TALLARINES AL HUEVO/ROSA",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 390
+  },
+  {
+    "idproducto": "20156",
+    "Nombre producto": "TALLARINES AL HUEVO/TUCO POLLO",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 365
+  },
+  {
+    "idproducto": "20157",
+    "Nombre producto": "TALLARINES AL HUEVO/TUCO CARNE",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 365
+  },
+  {
+    "idproducto": "20158",
+    "Nombre producto": "TALLARINES ALBAHACA/ROSA",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 390
+  },
+  {
+    "idproducto": "20159",
+    "Nombre producto": "TALLARINES DE ESPINACA/CARUSSO",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 390
+  },
+  {
+    "idproducto": "20160",
+    "Nombre producto": "TALLARINES DE ESPINACA/CRIOLLA",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 330
+  },
+  {
+    "idproducto": "20161",
+    "Nombre producto": "TALLARINES DE ESPINACA/PESTO",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 365
+  },
+  {
+    "idproducto": "20162",
+    "Nombre producto": "TALLARINES DE ESPINACA/POMAROLA",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 365
+  },
+  {
+    "idproducto": "20163",
+    "Nombre producto": "TALLARINES DE ESPINACA/ROSA",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 390
+  },
+  {
+    "idproducto": "20190",
+    "Nombre producto": "CANELONES VERDURA KILO MICRO",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 654
+  },
+  {
+    "idproducto": "20191",
+    "Nombre producto": "CANELONES CHOCLO PORCION HORNO",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 390
+  },
+  {
+    "idproducto": "20192",
+    "Nombre producto": "CANELONES CHOCLO PORCION MICRO",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 390
+  },
+  {
+    "idproducto": "20165",
+    "Nombre producto": "TALLARINES DE ESPINACA/TUCO POLLO",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 365
+  },
+  {
+    "idproducto": "20166",
+    "Nombre producto": "TALLARINES DE MORRON/4 QUESOS",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 390
+  },
+  {
+    "idproducto": "20167",
+    "Nombre producto": "TALLARINES DE MORRON/ROSA",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 390
+  },
+  {
+    "idproducto": "20168",
+    "Nombre producto": "TALLARINES DE MORRON",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 390
+  },
+  {
+    "idproducto": "20235",
+    "Nombre producto": "CAPELETIS CON CARUSO",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 460
+  },
+  {
+    "idproducto": "2067",
+    "Nombre producto": "PINITOS DE VERDURA/MANTECA",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 365
+  },
+  {
+    "idproducto": "2068",
+    "Nombre producto": "PINITOS DE VERDURA/PESTO",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 405
+  },
+  {
+    "idproducto": "2069",
+    "Nombre producto": "PINITOS DE VERDURA/POMAROLA",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 405
+  },
+  {
+    "idproducto": "2070",
+    "Nombre producto": "PINITOS DE VERDURA/ROSA",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 440
+  },
+  {
+    "idproducto": "2071",
+    "Nombre producto": "PINITOS DE VERDURA/TUCO DE CARNE",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 405
+  },
+  {
+    "idproducto": "2072",
+    "Nombre producto": "PINITOS DE VERDURA/TUCO DE POLLO",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 405
+  },
+  {
+    "idproducto": "20117",
+    "Nombre producto": "ROMANITOS JAM Y MOZZA/ROSA",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 460
+  },
+  {
+    "idproducto": "20182",
+    "Nombre producto": "CANELONES CARNE KILO MICRO",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 654
+  },
+  {
+    "idproducto": "20183",
+    "Nombre producto": "CANELONES POLLO PORCION HORNO",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 390
+  },
+  {
+    "idproducto": "20184",
+    "Nombre producto": "CANELONES POLLO PORCION MICRO",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 390
+  },
+  {
+    "idproducto": "20169",
+    "Nombre producto": "TORTELINES/PESTO",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 365
+  },
+  {
+    "idproducto": "20170",
+    "Nombre producto": "TORTELINES/TUCO CARNE",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 365
+  },
+  {
+    "idproducto": "20171",
+    "Nombre producto": "TORTELINES/TUCO POLLO",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 365
+  },
+  {
+    "idproducto": "20172",
+    "Nombre producto": "TORTELINES/ROSA",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 390
+  },
+  {
+    "idproducto": "20173",
+    "Nombre producto": "TORTELINES/ACEITE",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 335
+  },
+  {
+    "idproducto": "20174",
+    "Nombre producto": "TORTELINES/CARUSSO",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 390
+  },
+  {
+    "idproducto": "20175",
+    "Nombre producto": "TORTELINES/CRIOLLA",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 365
+  },
+  {
+    "idproducto": "20177",
+    "Nombre producto": "TORTELINES/POMAROLA",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 365
+  },
+  {
+    "idproducto": "20179",
+    "Nombre producto": "CANELONES CARNE PORCION HORNO",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 390
+  },
+  {
+    "idproducto": "20180",
+    "Nombre producto": "CANELONES CARNE PORCION MICRO",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 390
+  },
+  {
+    "idproducto": "20247",
+    "Nombre producto": "ÑOQUIS CON POMAROLA",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 365
+  },
+  {
+    "idproducto": "20248",
+    "Nombre producto": "RAVIOLONES CALABAZA/TUCO POLLO",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 430
+  },
+  {
+    "idproducto": "20249",
+    "Nombre producto": "TORTELINES C/ACEITE",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 335
+  },
+  {
+    "idproducto": "20250",
+    "Nombre producto": "ÑOQUIS C/SALSA  ROSA",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 390
+  },
+  {
+    "idproducto": "20218",
+    "Nombre producto": "ÑOQUIS C/TUCO CARNE",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 365
+  },
+  {
+    "idproducto": "20219",
+    "Nombre producto": "ÑOQUIS C/CARUSO",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 390
+  },
+  {
+    "idproducto": "20220",
+    "Nombre producto": "ÑOQUIS C/TUCO POLLO",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 365
+  },
+  {
+    "idproducto": "20251",
+    "Nombre producto": "RAVIOLON CALABAZA/PESTO",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 430
+  },
+  {
+    "idproducto": "20164",
+    "Nombre producto": "TALLARINES DE ESPINACA/TUCO CARNE",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 365
+  },
+  {
+    "idproducto": "20176",
+    "Nombre producto": "TORTELINES/MANTECA",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 335
+  },
+  {
+    "idproducto": "3539",
+    "Nombre producto": "AGNOLOTIS J Y MUZZA/CARUSSO",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 440
+  },
+  {
+    "idproducto": "20135",
+    "Nombre producto": "SORRENTINOS MARISCOS/ROSA",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 460
+  },
+  {
+    "idproducto": "20244",
+    "Nombre producto": "SORRENTINO R Y N/ TUCO POLLO",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 430
+  },
+  {
+    "idproducto": "2811",
+    "Nombre producto": "MALFATTI CARBONERA",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 390
+  },
+  {
+    "idproducto": "2609",
+    "Nombre producto": "SORRENTINOS R Y N/ CARUSO",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 460
+  },
+  {
+    "idproducto": "06125",
+    "Nombre producto": "TORTELINES/4 QUESOS",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 390
+  },
+  {
+    "idproducto": "20233",
+    "Nombre producto": "ROMANITOS C/SALSA 4 QUESOS",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 460
+  },
+  {
+    "idproducto": "2076",
+    "Nombre producto": "RAVIOLES 4 QUESOS/CRIOLLA",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 365
+  },
+  {
+    "idproducto": "2089",
+    "Nombre producto": "RAVIOLES JAM Y POLLO/PESTO",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 365
+  },
+  {
+    "idproducto": "20211",
+    "Nombre producto": "LASAGNA CHOCLO KILO MICRO",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 720
+  },
+  {
+    "idproducto": "20230",
+    "Nombre producto": "ROMANITOS C/POMAROLA",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 430
+  },
+  {
+    "idproducto": "2061",
+    "Nombre producto": "PINITOS DE POLLO/TUCO DE CARNE",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 405
+  },
+  {
+    "idproducto": "3546",
+    "Nombre producto": "AGNOLOTIS DE VERDURA/4 QUESOS",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 425
+  },
+  {
+    "idproducto": "3547",
+    "Nombre producto": "AGNOLOTIS DE VERDURA/ACEITE",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 350
+  },
+  {
+    "idproducto": "3548",
+    "Nombre producto": "AGNOLOTIS DE VERDURA/CARUSSO",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 440
+  },
+  {
+    "idproducto": "20246",
+    "Nombre producto": "MOÑAS CON SALSA BLANCA",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 0
+  },
+  {
+    "idproducto": "3527",
+    "Nombre producto": "AGNOLOTIS DE R. Y NUEZ/TUCO CARNE",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 390
+  },
+  {
+    "idproducto": "3528",
+    "Nombre producto": "AGNOLOTIS DE R. Y NUEZ/ACEITE",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 350
+  },
+  {
+    "idproducto": "3529",
+    "Nombre producto": "AGNOLOTIS DE R. Y NUEZ/CARUSSO",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 425
+  },
+  {
+    "idproducto": "20226",
+    "Nombre producto": "ROMANITOS C/ACEITE",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 390
+  },
+  {
+    "idproducto": "20227",
+    "Nombre producto": "ROMANITOS C/MANTECA",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 390
+  },
+  {
+    "idproducto": "20228",
+    "Nombre producto": "ROMANITOS C/TUCO CARNE",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 430
+  },
+  {
+    "idproducto": "20222",
+    "Nombre producto": "ÑOQUIS CON ACEITE3",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 330
+  },
+  {
+    "idproducto": "20223",
+    "Nombre producto": "ÑOQUIS C/ FILETO",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 365
+  },
+  {
+    "idproducto": "20224",
+    "Nombre producto": "ÑOQUIS C/ PESTO",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 365
+  },
+  {
+    "idproducto": "2021",
+    "Nombre producto": "LASAGNA CARNE PORCION MICRO",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 432
+  },
+  {
+    "idproducto": "20231",
+    "Nombre producto": "ROMANITOS C/SALSA CRIOLLA",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 430
+  },
+  {
+    "idproducto": "20232",
+    "Nombre producto": "ROMANITOS C/SALSA CARUSSO",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 460
+  },
+  {
+    "idproducto": "2022",
+    "Nombre producto": "LASAGNA POLLO PORCION MICRO",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 432
+  },
+  {
+    "idproducto": "20201",
+    "Nombre producto": "LASAGNA CARNE KILO MICRO",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 720
+  },
+  {
+    "idproducto": "20205",
+    "Nombre producto": "LASAGNA VERDURA PORCION MICRO",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 432
+  },
+  {
+    "idproducto": "20209",
+    "Nombre producto": "LASAGNA CHOCLO PORCION MICRO",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 432
+  },
+  {
+    "idproducto": "2806",
+    "Nombre producto": "CAPELETONES",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 790
+  },
+  {
+    "idproducto": "2810",
+    "Nombre producto": "LIBRE",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 0
+  },
+  {
+    "idproducto": "2805",
+    "Nombre producto": "LASAGNA POLLO KILO HORNO",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 720
+  },
+  {
+    "idproducto": "2607",
+    "Nombre producto": "LASAGNA DELIVERY  PORCION",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 432
+  },
+  {
+    "idproducto": "2812",
+    "Nombre producto": "ÑOQUIS CON ACEITE O MANTECA",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 365
+  },
+  {
+    "idproducto": "2602",
+    "Nombre producto": "ÑOQUIS X KILO",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 370
+  },
+  {
+    "idproducto": "2807",
+    "Nombre producto": "LIBRE",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 0
+  },
+  {
+    "idproducto": "2813",
+    "Nombre producto": "RAVIOLES X100",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 350
+  },
+  {
+    "idproducto": "2613",
+    "Nombre producto": "RAVIOLES 4 QUESOS",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 350
+  },
+  {
+    "idproducto": "2601",
+    "Nombre producto": "RAVIOLES DELIVERY X100",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 350
+  },
+  {
+    "idproducto": "2612",
+    "Nombre producto": "RAVIOLES RICOTTA",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 350
+  },
+  {
+    "idproducto": "2611",
+    "Nombre producto": "RAVIOLES VERDURA",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 350
+  },
+  {
+    "idproducto": "2808",
+    "Nombre producto": "RAVIOLONES CALABAZA",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 790
+  },
+  {
+    "idproducto": "20213",
+    "Nombre producto": "LASAGNA COMBINADA PORCION MICRO",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 432
+  },
+  {
+    "idproducto": "20221",
+    "Nombre producto": "ÑOQUIS C/CUATRO QUESOS",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 390
+  },
+  {
+    "idproducto": "20225",
+    "Nombre producto": "ROMANITOS X KILO",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 790
+  },
+  {
+    "idproducto": "20229",
+    "Nombre producto": "ROMANITOS C/TUCO DE POLLO",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 430
+  },
+  {
+    "idproducto": "20198",
+    "Nombre producto": "CANELONES COMBINADOS KILO MICRO",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 654
+  },
+  {
+    "idproducto": "20199",
+    "Nombre producto": "LASAGNA CARNE PORCION HORNO",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 432
+  },
+  {
+    "idproducto": "20200",
+    "Nombre producto": "LASAGNA CARNE KILO HORNO",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 720
+  },
+  {
+    "idproducto": "20217",
+    "Nombre producto": "ÑOQUIS/MANTECA",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 330
+  },
+  {
+    "idproducto": "2809",
+    "Nombre producto": "RAVIOLONES CAPRESE",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 790
+  },
+  {
+    "idproducto": "2606",
+    "Nombre producto": "SORRENTINOS J Y M /TUCO POLLO",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 430
+  },
+  {
+    "idproducto": "2802",
+    "Nombre producto": "SORRENTINOS JAMON Y MUZZA",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 790
+  },
+  {
+    "idproducto": "2803",
+    "Nombre producto": "SORRENTINOS R Y NUEZ",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 790
+  },
+  {
+    "idproducto": "20236",
+    "Nombre producto": "CAPELETIS CON TUCO POLLO",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 430
+  },
+  {
+    "idproducto": "20240",
+    "Nombre producto": "RAVIOLONES CALA C/4QUESOS",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 460
+  },
+  {
+    "idproducto": "3502",
+    "Nombre producto": "AGNOLOTIS DE R. Y NUEZ/CRIOLLA",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 390
+  },
+  {
+    "idproducto": "3503",
+    "Nombre producto": "AGNOLOTIS DE VERDURA/CRIOLLA",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 405
+  },
+  {
+    "idproducto": "3530",
+    "Nombre producto": "AGNOLOTIS DE R. Y NUEZ/PESTO",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 390
+  },
+  {
+    "idproducto": "3531",
+    "Nombre producto": "AGNOLOTIS DE R. Y NUEZ/POMAROLLA",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 390
+  },
+  {
+    "idproducto": "3532",
+    "Nombre producto": "AGNOLOTIS DE R. Y NUEZ/TUCO POLLO",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 390
+  },
+  {
+    "idproducto": "3533",
+    "Nombre producto": "AGNOLOTIS J Y MUZZA/4 QUESOS",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 440
+  },
+  {
+    "idproducto": "3534",
+    "Nombre producto": "AGNOLOTIS J Y MUZZA/POMAROLA",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 405
+  },
+  {
+    "idproducto": "3535",
+    "Nombre producto": "AGNOLOTIS J Y MUZZA/PESTO",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 405
+  },
+  {
+    "idproducto": "3536",
+    "Nombre producto": "AGNOLOTIS J Y MUZZA/MANTECA",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 365
+  },
+  {
+    "idproducto": "3537",
+    "Nombre producto": "AGNOLOTIS J Y MUZZA/CRIOLLA",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 405
+  },
+  {
+    "idproducto": "3538",
+    "Nombre producto": "AGNOLOTIS J Y MUZZA/ACEITE",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 365
+  },
+  {
+    "idproducto": "3540",
+    "Nombre producto": "AGNOLOTIS J Y MUZZA/ROSA",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 440
+  },
+  {
+    "idproducto": "3541",
+    "Nombre producto": "AGNOLOTIS J Y MUZZA/TUCO CARNE",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 405
+  },
+  {
+    "idproducto": "3542",
+    "Nombre producto": "AGNOLOTIS J Y MUZZA/TUCO POLLO",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 405
+  },
+  {
+    "idproducto": "3543",
+    "Nombre producto": "AGNOLOTIS DE R. Y NUEZ/MANTECA",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 350
+  },
+  {
+    "idproducto": "3544",
+    "Nombre producto": "AGNOLOTIS DE RICOTA Y NUEZ/4 QUESOS",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 425
+  },
+  {
+    "idproducto": "3545",
+    "Nombre producto": "AGNOLOTIS DE R. Y NUEZ/ROSA",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 425
+  },
+  {
+    "idproducto": "20242",
+    "Nombre producto": "RAVIOLONES DE VERDURA",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 790
+  },
+  {
+    "idproducto": "20245",
+    "Nombre producto": "SORRENTINO R Y N/ FILETO",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 430
+  },
+  {
+    "idproducto": "20214",
+    "Nombre producto": "LASAGNA COMBINADA KILO HORNO",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 720
+  },
+  {
+    "idproducto": "20215",
+    "Nombre producto": "LASAGNA COMBINADA KILO MICRO",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 720
+  },
+  {
+    "idproducto": "20194",
+    "Nombre producto": "CANELONES CHOCLO KILO MICRO",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 654
+  },
+  {
+    "idproducto": "20195",
+    "Nombre producto": "CANELONES COMBINADOS PORCION HORNO",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 390
+  },
+  {
+    "idproducto": "20196",
+    "Nombre producto": "CANELONES COMBINADOS PORCION MICRO",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 390
+  },
+  {
+    "idproducto": "2026",
+    "Nombre producto": "TALLARINES DELIVERY",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 340
+  },
+  {
+    "idproducto": "2028",
+    "Nombre producto": "TIRABUZONES",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 360
+  },
+  {
+    "idproducto": "2053",
+    "Nombre producto": "PINITOS POLLO/4 QUESOS",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 440
+  },
+  {
+    "idproducto": "203549",
+    "Nombre producto": "RAVIOLONES CERDO BRASEADO C/4 QUESOS",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 390
+  },
+  {
+    "idproducto": "2055",
+    "Nombre producto": "RAVIOLONES CERDO BRASEACO /CARUSO",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 460
+  },
+  {
+    "idproducto": "2056",
+    "Nombre producto": "PINITOS DE POLLO/CRIOLLA",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 405
+  },
+  {
+    "idproducto": "2057",
+    "Nombre producto": "PINITOS DE POLLO/MANTECA",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 365
+  },
+  {
+    "idproducto": "2058",
+    "Nombre producto": "PINITOS DE POLLO/PESTO",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 405
+  },
+  {
+    "idproducto": "2059",
+    "Nombre producto": "PINITOS DE POLLO/POMAROLA",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 405
+  },
+  {
+    "idproducto": "2060",
+    "Nombre producto": "PINITOS DE POLLO/ROSA",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 440
+  },
+  {
+    "idproducto": "20243",
+    "Nombre producto": "SORRENTINO R Y N/TUCO CARNE",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 430
+  },
+  {
+    "idproducto": "20189",
+    "Nombre producto": "CANELONES VERDURA KILO HORNO",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 654
+  },
+  {
+    "idproducto": "20193",
+    "Nombre producto": "CANELONES CHOCLO KILO HORNO",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 654
+  },
+  {
+    "idproducto": "20197",
+    "Nombre producto": "CANELONES COMBINADOS KILO HORNO",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 654
+  },
+  {
+    "idproducto": "06124",
+    "Nombre producto": "TIRABUZONES DELIVERY",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 360
+  },
+  {
+    "idproducto": "20241",
+    "Nombre producto": "RAVIOLONES CON SALSA",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 430
+  },
+  {
+    "idproducto": "20181",
+    "Nombre producto": "CANELONES CARNE KILO HORNO",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 654
+  },
+  {
+    "idproducto": "20185",
+    "Nombre producto": "CANELONES POLLO KILO HORNO",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 654
+  },
+  {
+    "idproducto": "2023",
+    "Nombre producto": "SORRENTINOS S Y M  DELIVERY",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 800
+  },
+  {
+    "idproducto": "2025",
+    "Nombre producto": "TALLARINES AL WOK DELIVERY",
+    "descripcion grupo": "PASTAS PREPARADA",
+    "precio": 0
+  },
+  {
+    "idproducto": "20133",
+    "Nombre producto": "AGREGADO GUSTOS PIZZETAS",
+    "descripcion grupo": "PIZZAS",
+    "precio": 40
+  },
+  {
+    "idproducto": "20129",
+    "Nombre producto": "PIZZETA CON JAMON Y MUZZARELLA",
+    "descripcion grupo": "PIZZAS",
+    "precio": 180
+  },
+  {
+    "idproducto": "20130",
+    "Nombre producto": "PIZZETA CON JAMON, MUZZA, ANANA",
+    "descripcion grupo": "PIZZAS",
+    "precio": 200
+  },
+  {
+    "idproducto": "20128",
+    "Nombre producto": "PIZZETA CON MUZZARELLA",
+    "descripcion grupo": "PIZZAS",
+    "precio": 160
+  },
+  {
+    "idproducto": "20132",
+    "Nombre producto": "PIZZETA JAMON, MUZZA, PEPERONE",
+    "descripcion grupo": "PIZZAS",
+    "precio": 200
+  },
+  {
+    "idproducto": "20131",
+    "Nombre producto": "PIZZETA JAMON, MUZZA, TOMATE",
+    "descripcion grupo": "PIZZAS",
+    "precio": 200
+  },
+  {
+    "idproducto": "1809",
+    "Nombre producto": "PIZZETINES/BANDEJA",
+    "descripcion grupo": "PIZZAS",
+    "precio": 120
+  },
+  {
+    "idproducto": "1808",
+    "Nombre producto": "BOLO DE PIZZA 700 GR.",
+    "descripcion grupo": "PIZZAS",
+    "precio": 70
+  },
+  {
+    "idproducto": "20127",
+    "Nombre producto": "PIZZETAS SOLO SALSA",
+    "descripcion grupo": "PIZZAS",
+    "precio": 130
+  },
+  {
+    "idproducto": "06143",
+    "Nombre producto": "ALFAJOR MAICENA GDE",
+    "descripcion grupo": "POSTRES",
+    "precio": 78
+  },
+  {
+    "idproducto": "31014",
+    "Nombre producto": "ALFAJOR COCO Y D LECHE",
+    "descripcion grupo": "POSTRES",
+    "precio": 90
+  },
+  {
+    "idproducto": "06154",
+    "Nombre producto": "BROWNIES DE CHOCOLATE",
+    "descripcion grupo": "POSTRES",
+    "precio": 90
+  },
+  {
+    "idproducto": "06141",
+    "Nombre producto": "ALFAJOR BONOBON",
+    "descripcion grupo": "POSTRES",
+    "precio": 90
+  },
+  {
+    "idproducto": "06142",
+    "Nombre producto": "ALFAJOR CHOCO ARTESANAL",
+    "descripcion grupo": "POSTRES",
+    "precio": 90
+  },
+  {
+    "idproducto": "06147",
+    "Nombre producto": "PANQUEQUE DE MANZANA",
+    "descripcion grupo": "POSTRES",
+    "precio": 110
+  },
+  {
+    "idproducto": "06148",
+    "Nombre producto": "PANQUEQUE DE DULCE DE LECHE",
+    "descripcion grupo": "POSTRES",
+    "precio": 110
+  },
+  {
+    "idproducto": "06149",
+    "Nombre producto": "TIRAMISU",
+    "descripcion grupo": "POSTRES",
+    "precio": 130
+  },
+  {
+    "idproducto": "4000",
+    "Nombre producto": "AROS DE CEBOLLA DELIVERY",
+    "descripcion grupo": "PRECIOS X MAYOR",
+    "precio": 130
+  },
+  {
+    "idproducto": "4001",
+    "Nombre producto": "EMP GRANDES MAFA",
+    "descripcion grupo": "PRECIOS X MAYOR",
+    "precio": 26
+  },
+  {
+    "idproducto": "4008",
+    "Nombre producto": "TABLA AROS DE CEBOLLA REBOZADOS",
+    "descripcion grupo": "PRECIOS X MAYOR",
+    "precio": 140
+  },
+  {
+    "idproducto": "4002",
+    "Nombre producto": "EMP GRANDES PUNTA",
+    "descripcion grupo": "PRECIOS X MAYOR",
+    "precio": 20
+  },
+  {
+    "idproducto": "4006",
+    "Nombre producto": "TABLA DE EMPANADAS COPETIN",
+    "descripcion grupo": "PRECIOS X MAYOR",
+    "precio": 190
+  },
+  {
+    "idproducto": "4004",
+    "Nombre producto": "PUNTA  TARTAS",
+    "descripcion grupo": "PRECIOS X MAYOR",
+    "precio": 40
+  },
+  {
+    "idproducto": "4003",
+    "Nombre producto": "TABLA LA BARCA",
+    "descripcion grupo": "PRECIOS X MAYOR",
+    "precio": 370
+  },
+  {
+    "idproducto": "4005",
+    "Nombre producto": "TABLA PROVOLETA",
+    "descripcion grupo": "PRECIOS X MAYOR",
+    "precio": 300
+  },
+  {
+    "idproducto": "4007",
+    "Nombre producto": "TABLA TIRAS DE POLLO",
+    "descripcion grupo": "PRECIOS X MAYOR",
+    "precio": 190
+  },
+  {
+    "idproducto": "4009",
+    "Nombre producto": "TABLA TIRAS DE POLLO C/PAPAS PERMENT.",
+    "descripcion grupo": "PRECIOS X MAYOR",
+    "precio": 220
+  },
+  {
+    "idproducto": "1611",
+    "Nombre producto": "PASTA RELL MAF",
+    "descripcion grupo": "PRECIOS X MAYOR",
+    "precio": 266
+  },
+  {
+    "idproducto": "3001",
+    "Nombre producto": "PROMO TARTA + PEPSI 500",
+    "descripcion grupo": "PROMOCIONES",
+    "precio": -13
+  },
+  {
+    "idproducto": "3002",
+    "Nombre producto": "PROMO 7 EMP + 2 PEPSI 500",
+    "descripcion grupo": "PROMOCIONES",
+    "precio": -36
+  },
+  {
+    "idproducto": "3003",
+    "Nombre producto": "PROMO 6 EMP + VINO LA BARCA TANNAT CARRAU 375",
+    "descripcion grupo": "PROMOCIONES",
+    "precio": -39
+  },
+  {
+    "idproducto": "3004",
+    "Nombre producto": "PROMO 5 EMP + PEPSI 500",
+    "descripcion grupo": "PROMOCIONES",
+    "precio": -18
+  },
+  {
+    "idproducto": "3005",
+    "Nombre producto": "PROMO 3 EMP + PEPSI 500",
+    "descripcion grupo": "PROMOCIONES",
+    "precio": -13
+  },
+  {
+    "idproducto": "3006",
+    "Nombre producto": "PROMO 12 EMP + AGUA SABORIZADA SALUS 1.5L",
+    "descripcion grupo": "PROMOCIONES",
+    "precio": -60
+  },
+  {
+    "idproducto": "3007",
+    "Nombre producto": "PROMO 14 EMP + PEPSI 1.5L",
+    "descripcion grupo": "PROMOCIONES",
+    "precio": -98
+  },
+  {
+    "idproducto": "3008",
+    "Nombre producto": "PROMO 15 EMP + CERVEZA PILSEN 1L",
+    "descripcion grupo": "PROMOCIONES",
+    "precio": -140
+  },
+  {
+    "idproducto": "62016",
+    "Nombre producto": "MOUSSE DE FRUTILLA",
+    "descripcion grupo": "PY",
+    "precio": 0
+  },
+  {
+    "idproducto": "62017",
+    "Nombre producto": "ÑOQUIS DE RICOTTA Y ALBAHACA",
+    "descripcion grupo": "PY",
+    "precio": 0
+  },
+  {
+    "idproducto": "62018",
+    "Nombre producto": "PACK 2 EMP DE JAMÓN Y QUESO",
+    "descripcion grupo": "PY",
+    "precio": 0
+  },
+  {
+    "idproducto": "62019",
+    "Nombre producto": "PACK DE 2 EMPANADAS DE CARNE",
+    "descripcion grupo": "PY",
+    "precio": 0
+  },
+  {
+    "idproducto": "62020",
+    "Nombre producto": "PACK DE 2 EMPANADAS DE POLLO",
+    "descripcion grupo": "PY",
+    "precio": 0
+  },
+  {
+    "idproducto": "62021",
+    "Nombre producto": "PACK, 5 ALFAJORES MAICENA",
+    "descripcion grupo": "PY",
+    "precio": 0
+  },
+  {
+    "idproducto": "62022",
+    "Nombre producto": "PAGAS 1 K DE ÑOQUIS Y LLEVAS 1YMEDIO",
+    "descripcion grupo": "PY",
+    "precio": 0
+  },
+  {
+    "idproducto": "62023",
+    "Nombre producto": "PAGAS 1 K DE SORRENTINOS J Y MUZZA Y LLEVAS 1.250K",
+    "descripcion grupo": "PY",
+    "precio": 0
+  },
+  {
+    "idproducto": "62024",
+    "Nombre producto": "PAGAS 1 K RAVIOLONES DE CALABAZA/ Y LLEVAS 1.250K",
+    "descripcion grupo": "PY",
+    "precio": 0
+  },
+  {
+    "idproducto": "62025",
+    "Nombre producto": "PAGAS 100 RAVIOLES DE VERDURA Y LLEVAS 150",
+    "descripcion grupo": "PY",
+    "precio": 0
+  },
+  {
+    "idproducto": "62026",
+    "Nombre producto": "PASTA CRUDA - RAVIOLONES CAPRESSE KILO",
+    "descripcion grupo": "PY",
+    "precio": 0
+  },
+  {
+    "idproducto": "62027",
+    "Nombre producto": "PASTA CRUDA - RAVIOLONES DE ESPINACA (KG)",
+    "descripcion grupo": "PY",
+    "precio": 0
+  },
+  {
+    "idproducto": "62028",
+    "Nombre producto": "PASTA CRUDA - RAVIOLONES DE POLLO Y MUZZARELLA",
+    "descripcion grupo": "PY",
+    "precio": 0
+  },
+  {
+    "idproducto": "62029",
+    "Nombre producto": "PASTA CRUDA - RAVIOLONES DE VERDURA (KG)",
+    "descripcion grupo": "PY",
+    "precio": 0
+  },
+  {
+    "idproducto": "62030",
+    "Nombre producto": "PIZZA CON SALSA (CHICA)",
+    "descripcion grupo": "PY",
+    "precio": 0
+  },
+  {
+    "idproducto": "62032",
+    "Nombre producto": "PIZZA DE JAMÓN, MUZZARELLA Y ACEITUNAS (500 GR)",
+    "descripcion grupo": "PY",
+    "precio": 0
+  },
+  {
+    "idproducto": "62033",
+    "Nombre producto": "PIZZETA NAPOLITANA",
+    "descripcion grupo": "PY",
+    "precio": 0
+  },
+  {
+    "idproducto": "62034",
+    "Nombre producto": "PIZZETA PEPPERONI",
+    "descripcion grupo": "PY",
+    "precio": 0
+  },
+  {
+    "idproducto": "62035",
+    "Nombre producto": "PIZZETA TROPICAL",
+    "descripcion grupo": "PY",
+    "precio": 0
+  },
+  {
+    "idproducto": "62036",
+    "Nombre producto": "PROMO - 12 EMPANADAS + AGUA SABORIZADA SALUS 500 ML",
+    "descripcion grupo": "PY",
+    "precio": 0
+  },
+  {
+    "idproducto": "62037",
+    "Nombre producto": "QUESADILLA DE CERDO",
+    "descripcion grupo": "PY",
+    "precio": 0
+  },
+  {
+    "idproducto": "62038",
+    "Nombre producto": "QUESADILLA DE POLLO",
+    "descripcion grupo": "PY",
+    "precio": 0
+  },
+  {
+    "idproducto": "62039",
+    "Nombre producto": "RAVIOLONES DE ESPINACA (24 HORAS DE ANTICIPACIÓN)",
+    "descripcion grupo": "PY",
+    "precio": 0
+  },
+  {
+    "idproducto": "62040",
+    "Nombre producto": "RAVIOLONES DE RICOTTA (24 HORAS DE ANTICIPACIÓN)",
+    "descripcion grupo": "PY",
+    "precio": 0
+  },
+  {
+    "idproducto": "62041",
+    "Nombre producto": "REFRESCO PEPSI 500 ML",
+    "descripcion grupo": "PY",
+    "precio": 0
+  },
+  {
+    "idproducto": "62042",
+    "Nombre producto": "SALSA CRIOLLA",
+    "descripcion grupo": "PY",
+    "precio": 0
+  },
+  {
+    "idproducto": "62043",
+    "Nombre producto": "SALSA PARA ACOMPAÑAR- BARBACOA",
+    "descripcion grupo": "PY",
+    "precio": 0
+  },
+  {
+    "idproducto": "62044",
+    "Nombre producto": "SALSA PARA ACOMPAÑAR-ALIOLI",
+    "descripcion grupo": "PY",
+    "precio": 0
+  },
+  {
+    "idproducto": "62045",
+    "Nombre producto": "SALSAS PARA ACOMPAÑAR- BARBACOA",
+    "descripcion grupo": "PY",
+    "precio": 0
+  },
+  {
+    "idproducto": "62046",
+    "Nombre producto": "SALSAS PARA ACOMPAÑAR- NUEVO",
+    "descripcion grupo": "PY",
+    "precio": 0
+  },
+  {
+    "idproducto": "62064",
+    "Nombre producto": "VINO RESERVA TANNAT 750 ML",
+    "descripcion grupo": "PY",
+    "precio": 0
+  },
+  {
+    "idproducto": "62065",
+    "Nombre producto": "VINO ROSADO 750 ML",
+    "descripcion grupo": "PY",
+    "precio": 0
+  },
+  {
+    "idproducto": "62001",
+    "Nombre producto": "1 KG. PASTA CRUDA - MOÑAS AL HUEVO",
+    "descripcion grupo": "PY",
+    "precio": 0
+  },
+  {
+    "idproducto": "62002",
+    "Nombre producto": "1 KG. PASTA CRUDA - MOÑAS DE ESPINACA",
+    "descripcion grupo": "PY",
+    "precio": 0
+  },
+  {
+    "idproducto": "62003",
+    "Nombre producto": "1 KG. PASTA CRUDA - TIRABUZONES AL MORRÓN",
+    "descripcion grupo": "PY",
+    "precio": 0
+  },
+  {
+    "idproducto": "62004",
+    "Nombre producto": "1 KG. PASTA CRUDA - TIRABUZONES TRES SABORES",
+    "descripcion grupo": "PY",
+    "precio": 0
+  },
+  {
+    "idproducto": "62005",
+    "Nombre producto": "1 KG. PASTA CRUDA - VERMICELLI AL HUEVO",
+    "descripcion grupo": "PY",
+    "precio": 0
+  },
+  {
+    "idproducto": "62006",
+    "Nombre producto": "1K CRUDO TALLARIN AL HUEVO",
+    "descripcion grupo": "PY",
+    "precio": 0
+  },
+  {
+    "idproducto": "62007",
+    "Nombre producto": "1K SORRENTINO RICOTA NUEZ",
+    "descripcion grupo": "PY",
+    "precio": 0
+  },
+  {
+    "idproducto": "62008",
+    "Nombre producto": "AGUA SALUS SABORIZADA 1.5 L",
+    "descripcion grupo": "PY",
+    "precio": 0
+  },
+  {
+    "idproducto": "62009",
+    "Nombre producto": "CALZONE CAPRESE",
+    "descripcion grupo": "PY",
+    "precio": 0
+  },
+  {
+    "idproducto": "62010",
+    "Nombre producto": "CALZONE DE CERDO",
+    "descripcion grupo": "PY",
+    "precio": 0
+  },
+  {
+    "idproducto": "62011",
+    "Nombre producto": "CALZONE DE QUESO, LONGANIZA Y ACEITUNAS",
+    "descripcion grupo": "PY",
+    "precio": 0
+  },
+  {
+    "idproducto": "62012",
+    "Nombre producto": "CRUDO RAVIOLON CALABAZA (KG)",
+    "descripcion grupo": "PY",
+    "precio": 0
+  },
+  {
+    "idproducto": "62013",
+    "Nombre producto": "GASEOSA LÍNEA PEPSI 1.5 L",
+    "descripcion grupo": "PY",
+    "precio": 0
+  },
+  {
+    "idproducto": "62014",
+    "Nombre producto": "MOUSSE DE CHOCOLATE",
+    "descripcion grupo": "PY",
+    "precio": 0
+  },
+  {
+    "idproducto": "62015",
+    "Nombre producto": "MOUSSE DE DULCE DE LECHE",
+    "descripcion grupo": "PY",
+    "precio": 0
+  },
+  {
+    "idproducto": "62031",
+    "Nombre producto": "PIZZA CON SALSA (GRANDE)",
+    "descripcion grupo": "PY",
+    "precio": 0
+  },
+  {
+    "idproducto": "62047",
+    "Nombre producto": "SIN GLUTEN! - PACK DE 2 EMPANADAS DE JAMÓN Y QUESO",
+    "descripcion grupo": "PY",
+    "precio": 0
+  },
+  {
+    "idproducto": "62063",
+    "Nombre producto": "VINO LA BARCA TANNAT - MERLOT 750 ML",
+    "descripcion grupo": "PY",
+    "precio": 0
+  },
+  {
+    "idproducto": "62048",
+    "Nombre producto": "TARTA DE POLLO (INDIVIDUAL)",
+    "descripcion grupo": "PY",
+    "precio": 0
+  },
+  {
+    "idproducto": "62049",
+    "Nombre producto": "TARTA DE ZAPALLITOS (INDIVIDUAL)",
+    "descripcion grupo": "PY",
+    "precio": 0
+  },
+  {
+    "idproducto": "62050",
+    "Nombre producto": "TARTA TÍPICA",
+    "descripcion grupo": "PY",
+    "precio": 0
+  },
+  {
+    "idproducto": "62051",
+    "Nombre producto": "VINO CASTEL PUJOL CLÁSICO TANNAT 750 ML",
+    "descripcion grupo": "PY",
+    "precio": 0
+  },
+  {
+    "idproducto": "62052",
+    "Nombre producto": "VINO CEPAS BLANCAS SAUVIGNON BLANC 750 ML",
+    "descripcion grupo": "PY",
+    "precio": 0
+  },
+  {
+    "idproducto": "62053",
+    "Nombre producto": "VINO CEPAS NOBLES CABERNET SUAVIGNON 375 ML",
+    "descripcion grupo": "PY",
+    "precio": 0
+  },
+  {
+    "idproducto": "62054",
+    "Nombre producto": "VINO CEPAS NOBLES CABERNET SUAVIGNON 750 ML",
+    "descripcion grupo": "PY",
+    "precio": 0
+  },
+  {
+    "idproducto": "62055",
+    "Nombre producto": "VINO CEPAS NOBLES TANNAT 750 ML",
+    "descripcion grupo": "PY",
+    "precio": 0
+  },
+  {
+    "idproducto": "62056",
+    "Nombre producto": "VINO CEPAS TINTAS MERLOT RESERVA 750 ML",
+    "descripcion grupo": "PY",
+    "precio": 0
+  },
+  {
+    "idproducto": "62057",
+    "Nombre producto": "VINO H . STAGNARI MARSELAN",
+    "descripcion grupo": "PY",
+    "precio": 0
+  },
+  {
+    "idproducto": "62058",
+    "Nombre producto": "VINO H . STAGNARI PETIT VERDOT",
+    "descripcion grupo": "PY",
+    "precio": 0
+  },
+  {
+    "idproducto": "62059",
+    "Nombre producto": "VINO H. STAGNARI- GRAN GUARDA TANNAT CABERNET",
+    "descripcion grupo": "PY",
+    "precio": 0
+  },
+  {
+    "idproducto": "62060",
+    "Nombre producto": "VINO H. STAGNARI-PREMIER C. SAUVGNON",
+    "descripcion grupo": "PY",
+    "precio": 0
+  },
+  {
+    "idproducto": "62061",
+    "Nombre producto": "VINO LA BARCA CABERNET - MERLOT 750 ML",
+    "descripcion grupo": "PY",
+    "precio": 0
+  },
+  {
+    "idproducto": "62062",
+    "Nombre producto": "VINO LA BARCA TANNAT - MERLOT 375 ML",
+    "descripcion grupo": "PY",
+    "precio": 0
+  },
+  {
+    "idproducto": "2604",
+    "Nombre producto": "AGUA TONICA 500ML",
+    "descripcion grupo": "REFRESCOS",
+    "precio": 95
+  },
+  {
+    "idproducto": "2626",
+    "Nombre producto": "PEPSI LIGHT 500ML",
+    "descripcion grupo": "REFRESCOS",
+    "precio": 95
+  },
+  {
+    "idproducto": "2642",
+    "Nombre producto": "SALUS NARANJA 1.5L S/GAS",
+    "descripcion grupo": "REFRESCOS",
+    "precio": 135
+  },
+  {
+    "idproducto": "2633",
+    "Nombre producto": "SALUS ANANA 1.5 LTS",
+    "descripcion grupo": "REFRESCOS",
+    "precio": 135
+  },
+  {
+    "idproducto": "2634",
+    "Nombre producto": "SALUS ANANA 500ML",
+    "descripcion grupo": "REFRESCOS",
+    "precio": 80
+  },
+  {
+    "idproducto": "2635",
+    "Nombre producto": "SALUS CITRUS 1.5 LTS",
+    "descripcion grupo": "REFRESCOS",
+    "precio": 135
+  },
+  {
+    "idproducto": "2637",
+    "Nombre producto": "SALUS 0",
+    "descripcion grupo": "REFRESCOS",
+    "precio": 10
+  },
+  {
+    "idproducto": "2638",
+    "Nombre producto": "SALUS LIMONADA 1.5L",
+    "descripcion grupo": "REFRESCOS",
+    "precio": 135
+  },
+  {
+    "idproducto": "2639",
+    "Nombre producto": "SA",
+    "descripcion grupo": "REFRESCOS",
+    "precio": 10
+  },
+  {
+    "idproducto": "2640",
+    "Nombre producto": "SALUS LIMONADA 500ML",
+    "descripcion grupo": "REFRESCOS",
+    "precio": 80
+  },
+  {
+    "idproducto": "2641",
+    "Nombre producto": "SALUS NARANJA 1.5L C/GAS",
+    "descripcion grupo": "REFRESCOS",
+    "precio": 135
+  },
+  {
+    "idproducto": "2644",
+    "Nombre producto": "SALUS NARANJA 500ML C/GAS",
+    "descripcion grupo": "REFRESCOS",
+    "precio": 80
+  },
+  {
+    "idproducto": "2645",
+    "Nombre producto": "SALUS NARANJA 500ML S/GAS",
+    "descripcion grupo": "REFRESCOS",
+    "precio": 80
+  },
+  {
+    "idproducto": "2646",
+    "Nombre producto": "SALUS PERA 1.5L",
+    "descripcion grupo": "REFRESCOS",
+    "precio": 135
+  },
+  {
+    "idproducto": "2647",
+    "Nombre producto": "SALUS PERA 500ML",
+    "descripcion grupo": "REFRESCOS",
+    "precio": 80
+  },
+  {
+    "idproducto": "2648",
+    "Nombre producto": "SALUS POMELO 1.5L C/GAS",
+    "descripcion grupo": "REFRESCOS",
+    "precio": 135
+  },
+  {
+    "idproducto": "2650",
+    "Nombre producto": "SALUS POMELO 500 ML S/GAS",
+    "descripcion grupo": "REFRESCOS",
+    "precio": 80
+  },
+  {
+    "idproducto": "2603",
+    "Nombre producto": "7UP 1.5 LTS",
+    "descripcion grupo": "REFRESCOS",
+    "precio": 190
+  },
+  {
+    "idproducto": "2605",
+    "Nombre producto": "H2O CITRUS 1.5 LTS",
+    "descripcion grupo": "REFRESCOS",
+    "precio": 190
+  },
+  {
+    "idproducto": "2608",
+    "Nombre producto": "H2O CITRUS 500 ML",
+    "descripcion grupo": "REFRESCOS",
+    "precio": 95
+  },
+  {
+    "idproducto": "2610",
+    "Nombre producto": "7UP 500ML",
+    "descripcion grupo": "REFRESCOS",
+    "precio": 95
+  },
+  {
+    "idproducto": "2614",
+    "Nombre producto": "H2O LIMONADA 1.5 LTS",
+    "descripcion grupo": "REFRESCOS",
+    "precio": 190
+  },
+  {
+    "idproducto": "2615",
+    "Nombre producto": "H2O LIMONADA 500ML",
+    "descripcion grupo": "REFRESCOS",
+    "precio": 95
+  },
+  {
+    "idproducto": "2616",
+    "Nombre producto": "H2O NARANJA 1.5 LTS",
+    "descripcion grupo": "REFRESCOS",
+    "precio": 190
+  },
+  {
+    "idproducto": "2617",
+    "Nombre producto": "H2O NARANJA 500ML",
+    "descripcion grupo": "REFRESCOS",
+    "precio": 95
+  },
+  {
+    "idproducto": "2618",
+    "Nombre producto": "MIRINDA 1.5 LTS",
+    "descripcion grupo": "REFRESCOS",
+    "precio": 190
+  },
+  {
+    "idproducto": "2619",
+    "Nombre producto": "MIRINDA 500ML",
+    "descripcion grupo": "REFRESCOS",
+    "precio": 95
+  },
+  {
+    "idproducto": "2622",
+    "Nombre producto": "PEPSI 1.5 LTS",
+    "descripcion grupo": "REFRESCOS",
+    "precio": 190
+  },
+  {
+    "idproducto": "2623",
+    "Nombre producto": "PEPSI 500ML",
+    "descripcion grupo": "REFRESCOS",
+    "precio": 95
+  },
+  {
+    "idproducto": "2625",
+    "Nombre producto": "PEPSI BLACK 1.5 LT",
+    "descripcion grupo": "REFRESCOS",
+    "precio": 190
+  },
+  {
+    "idproducto": "2627",
+    "Nombre producto": "POMELO 1.5 LTS",
+    "descripcion grupo": "REFRESCOS",
+    "precio": 190
+  },
+  {
+    "idproducto": "2629",
+    "Nombre producto": "POMELO 500ML",
+    "descripcion grupo": "REFRESCOS",
+    "precio": 95
+  },
+  {
+    "idproducto": "2631",
+    "Nombre producto": "POMELO LGHT 500ML",
+    "descripcion grupo": "REFRESCOS",
+    "precio": 95
+  },
+  {
+    "idproducto": "2632",
+    "Nombre producto": "POMELO BLACK 1.5 LT",
+    "descripcion grupo": "REFRESCOS",
+    "precio": 190
+  },
+  {
+    "idproducto": "2651",
+    "Nombre producto": "SALUS",
+    "descripcion grupo": "REFRESCOS",
+    "precio": 10
+  },
+  {
+    "idproducto": "60014",
+    "Nombre producto": "MANTECA",
+    "descripcion grupo": "SALSAS",
+    "precio": 0
+  },
+  {
+    "idproducto": "60015",
+    "Nombre producto": "ACEITE",
+    "descripcion grupo": "SALSAS",
+    "precio": 0
+  },
+  {
+    "idproducto": "60007",
+    "Nombre producto": "SALSA ROSA",
+    "descripcion grupo": "SALSAS",
+    "precio": 0
+  },
+  {
+    "idproducto": "60001",
+    "Nombre producto": "TUCO DE CARNE",
+    "descripcion grupo": "SALSAS",
+    "precio": 0
+  },
+  {
+    "idproducto": "60002",
+    "Nombre producto": "TUCO DE POLLO",
+    "descripcion grupo": "SALSAS",
+    "precio": 0
+  },
+  {
+    "idproducto": "60003",
+    "Nombre producto": "SALSA POMAROLA",
+    "descripcion grupo": "SALSAS",
+    "precio": 0
+  },
+  {
+    "idproducto": "60004",
+    "Nombre producto": "SALSA HONGOSY JAMON",
+    "descripcion grupo": "SALSAS",
+    "precio": 0
+  },
+  {
+    "idproducto": "60005",
+    "Nombre producto": "SALSA CUATRO QUESO",
+    "descripcion grupo": "SALSAS",
+    "precio": 0
+  },
+  {
+    "idproducto": "60006",
+    "Nombre producto": "SALSA BOLOGNESA",
+    "descripcion grupo": "SALSAS",
+    "precio": 0
+  },
+  {
+    "idproducto": "60008",
+    "Nombre producto": "PESTO",
+    "descripcion grupo": "SALSAS",
+    "precio": 0
+  },
+  {
+    "idproducto": "60009",
+    "Nombre producto": "QUESO RALLADO",
+    "descripcion grupo": "SALSAS",
+    "precio": 0
+  },
+  {
+    "idproducto": "60010",
+    "Nombre producto": "CALENTAL AL HORNO",
+    "descripcion grupo": "SALSAS",
+    "precio": 0
+  },
+  {
+    "idproducto": "60011",
+    "Nombre producto": "CALENTAR MICROONDAS",
+    "descripcion grupo": "SALSAS",
+    "precio": 0
+  },
+  {
+    "idproducto": "60012",
+    "Nombre producto": "PORCION",
+    "descripcion grupo": "SALSAS",
+    "precio": 0
+  },
+  {
+    "idproducto": "60013",
+    "Nombre producto": "KILO",
+    "descripcion grupo": "SALSAS",
+    "precio": 0
+  },
+  {
+    "idproducto": "4617",
+    "Nombre producto": "SALSA POMAROLA 500GR",
+    "descripcion grupo": "SALSAS PARA PASTAS",
+    "precio": 360
+  },
+  {
+    "idproducto": "4630",
+    "Nombre producto": "TUCO DE POLLO KILO",
+    "descripcion grupo": "SALSAS PARA PASTAS",
+    "precio": 720
+  },
+  {
+    "idproducto": "4638",
+    "Nombre producto": "BOLOGNESA 250G",
+    "descripcion grupo": "SALSAS PARA PASTAS",
+    "precio": 180
+  },
+  {
+    "idproducto": "4639",
+    "Nombre producto": "BOLOGNESA 500G",
+    "descripcion grupo": "SALSAS PARA PASTAS",
+    "precio": 360
+  },
+  {
+    "idproducto": "4631",
+    "Nombre producto": "QUESO RALLADO 100GR",
+    "descripcion grupo": "SALSAS PARA PASTAS",
+    "precio": 120
+  },
+  {
+    "idproducto": "4632",
+    "Nombre producto": "Q. RALLADO HEBRA 150GR",
+    "descripcion grupo": "SALSAS PARA PASTAS",
+    "precio": 150
+  },
+  {
+    "idproducto": "4636",
+    "Nombre producto": "CONSERVA DE MORRONES LA BARCA 600G",
+    "descripcion grupo": "SALSAS PARA PASTAS",
+    "precio": 250
+  },
+  {
+    "idproducto": "4618",
+    "Nombre producto": "SALSA POMAROLA 750GR",
+    "descripcion grupo": "SALSAS PARA PASTAS",
+    "precio": 540
+  },
+  {
+    "idproducto": "4619",
+    "Nombre producto": "SALSA POMAROLA KILO",
+    "descripcion grupo": "SALSAS PARA PASTAS",
+    "precio": 720
+  },
+  {
+    "idproducto": "4620",
+    "Nombre producto": "SALSA ROSA",
+    "descripcion grupo": "SALSAS PARA PASTAS",
+    "precio": 780
+  },
+  {
+    "idproducto": "4621",
+    "Nombre producto": "SALSA ROSA 250GR",
+    "descripcion grupo": "SALSAS PARA PASTAS",
+    "precio": 195
+  },
+  {
+    "idproducto": "4622",
+    "Nombre producto": "SALSA ROSA 500GR",
+    "descripcion grupo": "SALSAS PARA PASTAS",
+    "precio": 390
+  },
+  {
+    "idproducto": "4623",
+    "Nombre producto": "TUCO DE CARNE KILO",
+    "descripcion grupo": "SALSAS PARA PASTAS",
+    "precio": 720
+  },
+  {
+    "idproducto": "4624",
+    "Nombre producto": "TUCO DE CARNE 250GR",
+    "descripcion grupo": "SALSAS PARA PASTAS",
+    "precio": 180
+  },
+  {
+    "idproducto": "4625",
+    "Nombre producto": "TUCO DE CARNE 500GR",
+    "descripcion grupo": "SALSAS PARA PASTAS",
+    "precio": 360
+  },
+  {
+    "idproducto": "4626",
+    "Nombre producto": "TUCO DE CARNE 750GR",
+    "descripcion grupo": "SALSAS PARA PASTAS",
+    "precio": 540
+  },
+  {
+    "idproducto": "4627",
+    "Nombre producto": "TUCO DE POLLO 250GR",
+    "descripcion grupo": "SALSAS PARA PASTAS",
+    "precio": 180
+  },
+  {
+    "idproducto": "4628",
+    "Nombre producto": "TUCO DE POLLO 500GR",
+    "descripcion grupo": "SALSAS PARA PASTAS",
+    "precio": 360
+  },
+  {
+    "idproducto": "4629",
+    "Nombre producto": "TUCO DE POLLO 750GR",
+    "descripcion grupo": "SALSAS PARA PASTAS",
+    "precio": 540
+  },
+  {
+    "idproducto": "4601",
+    "Nombre producto": "QUESO SBRINZ PORCIONADO",
+    "descripcion grupo": "SALSAS PARA PASTAS",
+    "precio": 1200
+  },
+  {
+    "idproducto": "4602",
+    "Nombre producto": "PESTO",
+    "descripcion grupo": "SALSAS PARA PASTAS",
+    "precio": 1000
+  },
+  {
+    "idproducto": "4604",
+    "Nombre producto": "SALSA 4 QUESOS 250GR",
+    "descripcion grupo": "SALSAS PARA PASTAS",
+    "precio": 195
+  },
+  {
+    "idproducto": "4605",
+    "Nombre producto": "SALSA 4 QUESOS 500GR",
+    "descripcion grupo": "SALSAS PARA PASTAS",
+    "precio": 390
+  },
+  {
+    "idproducto": "4606",
+    "Nombre producto": "SALSA 4 QUESOS 750GR",
+    "descripcion grupo": "SALSAS PARA PASTAS",
+    "precio": 585
+  },
+  {
+    "idproducto": "4607",
+    "Nombre producto": "SALSA 4 QUESOS KILO",
+    "descripcion grupo": "SALSAS PARA PASTAS",
+    "precio": 780
+  },
+  {
+    "idproducto": "4608",
+    "Nombre producto": "SALSA BECHAMEL KILO",
+    "descripcion grupo": "SALSAS PARA PASTAS",
+    "precio": 610
+  },
+  {
+    "idproducto": "4609",
+    "Nombre producto": "SALSA CARUSSO 250GR",
+    "descripcion grupo": "SALSAS PARA PASTAS",
+    "precio": 195
+  },
+  {
+    "idproducto": "4610",
+    "Nombre producto": "SALSA CARUSSO 500GR",
+    "descripcion grupo": "SALSAS PARA PASTAS",
+    "precio": 390
+  },
+  {
+    "idproducto": "4611",
+    "Nombre producto": "SALSA CARUSSO 750GR",
+    "descripcion grupo": "SALSAS PARA PASTAS",
+    "precio": 585
+  },
+  {
+    "idproducto": "4612",
+    "Nombre producto": "SALSA CARUSSO KILO",
+    "descripcion grupo": "SALSAS PARA PASTAS",
+    "precio": 780
+  },
+  {
+    "idproducto": "4613",
+    "Nombre producto": "CONSERVA DE TOMATE  LA BARCA 600G",
+    "descripcion grupo": "SALSAS PARA PASTAS",
+    "precio": 150
+  },
+  {
+    "idproducto": "4614",
+    "Nombre producto": "SALSA CRIOLLA 500GR",
+    "descripcion grupo": "SALSAS PARA PASTAS",
+    "precio": 360
+  },
+  {
+    "idproducto": "4615",
+    "Nombre producto": "SALSA CRIOLLA KILO",
+    "descripcion grupo": "SALSAS PARA PASTAS",
+    "precio": 720
+  },
+  {
+    "idproducto": "4616",
+    "Nombre producto": "SALSA POMAROLA 250GR",
+    "descripcion grupo": "SALSAS PARA PASTAS",
+    "precio": 180
+  },
+  {
+    "idproducto": "61009",
+    "Nombre producto": "TUCO DE POLLO",
+    "descripcion grupo": "SALSAS WEB",
+    "precio": 40
+  },
+  {
+    "idproducto": "61001",
+    "Nombre producto": "PESTO",
+    "descripcion grupo": "SALSAS WEB",
+    "precio": 80
+  },
+  {
+    "idproducto": "61006",
+    "Nombre producto": "CUATRO QUESOS",
+    "descripcion grupo": "SALSAS WEB",
+    "precio": 80
+  },
+  {
+    "idproducto": "61002",
+    "Nombre producto": "HONGOS Y JAMON",
+    "descripcion grupo": "SALSAS WEB",
+    "precio": 80
+  },
+  {
+    "idproducto": "61003",
+    "Nombre producto": "MANTECA",
+    "descripcion grupo": "SALSAS WEB",
+    "precio": 0
+  },
+  {
+    "idproducto": "61004",
+    "Nombre producto": "ACEITE",
+    "descripcion grupo": "SALSAS WEB",
+    "precio": 0
+  },
+  {
+    "idproducto": "61005",
+    "Nombre producto": "POMAROLA",
+    "descripcion grupo": "SALSAS WEB",
+    "precio": 40
+  },
+  {
+    "idproducto": "61007",
+    "Nombre producto": "ROSA",
+    "descripcion grupo": "SALSAS WEB",
+    "precio": 80
+  },
+  {
+    "idproducto": "61008",
+    "Nombre producto": "TUCO DE CARNE",
+    "descripcion grupo": "SALSAS WEB",
+    "precio": 40
+  },
+  {
+    "idproducto": "1909",
+    "Nombre producto": "TARTAS   J Y QUESO",
+    "descripcion grupo": "TARTAS",
+    "precio": 215
+  },
+  {
+    "idproducto": "1910",
+    "Nombre producto": "TARTA TROPICAL (J, Q Y ANANA)",
+    "descripcion grupo": "TARTAS",
+    "precio": 215
+  },
+  {
+    "idproducto": "1912",
+    "Nombre producto": "TARTA UNICA (PUERROS)",
+    "descripcion grupo": "TARTAS",
+    "precio": 215
+  },
+  {
+    "idproducto": "1921",
+    "Nombre producto": "TARTA CAPRESE",
+    "descripcion grupo": "TARTAS",
+    "precio": 215
+  },
+  {
+    "idproducto": "1920",
+    "Nombre producto": "TARTA CEBOLLA Y QUESO",
+    "descripcion grupo": "TARTAS",
+    "precio": 215
+  },
+  {
+    "idproducto": "1918",
+    "Nombre producto": "TARTA DE COCO",
+    "descripcion grupo": "TARTAS",
+    "precio": 215
+  },
+  {
+    "idproducto": "1913",
+    "Nombre producto": "TARTA LIGERA (RICOTA/ESPINACA)",
+    "descripcion grupo": "TARTAS",
+    "precio": 215
+  },
+  {
+    "idproducto": "1911",
+    "Nombre producto": "TARTA NAPOLITANA (J, Q/TOMATE)",
+    "descripcion grupo": "TARTAS",
+    "precio": 215
+  },
+  {
+    "idproducto": "06198",
+    "Nombre producto": "DAIKIRI",
+    "descripcion grupo": "TRAGOS",
+    "precio": 120
+  },
+  {
+    "idproducto": "06203",
+    "Nombre producto": "MARTINI",
+    "descripcion grupo": "TRAGOS",
+    "precio": 80
+  },
+  {
+    "idproducto": "06204",
+    "Nombre producto": "MOJITO",
+    "descripcion grupo": "TRAGOS",
+    "precio": 120
+  },
+  {
+    "idproducto": "06205",
+    "Nombre producto": "RON",
+    "descripcion grupo": "TRAGOS",
+    "precio": 75
+  },
+  {
+    "idproducto": "06206",
+    "Nombre producto": "SEX ON THE BEACH",
+    "descripcion grupo": "TRAGOS",
+    "precio": 120
+  },
+  {
+    "idproducto": "06207",
+    "Nombre producto": "TEQUILA",
+    "descripcion grupo": "TRAGOS",
+    "precio": 90
+  },
+  {
+    "idproducto": "06208",
+    "Nombre producto": "TEQUILA SUNRISE",
+    "descripcion grupo": "TRAGOS",
+    "precio": 120
+  },
+  {
+    "idproducto": "06209",
+    "Nombre producto": "VODKA",
+    "descripcion grupo": "TRAGOS",
+    "precio": 80
+  },
+  {
+    "idproducto": "06191",
+    "Nombre producto": "CHAMPAGNE CHANDON",
+    "descripcion grupo": "TRAGOS",
+    "precio": 480
+  },
+  {
+    "idproducto": "06192",
+    "Nombre producto": "FERNET",
+    "descripcion grupo": "TRAGOS",
+    "precio": 120
+  },
+  {
+    "idproducto": "06193",
+    "Nombre producto": "SMIRNOFF ICE",
+    "descripcion grupo": "TRAGOS",
+    "precio": 80
+  },
+  {
+    "idproducto": "06194",
+    "Nombre producto": "BAILEYS",
+    "descripcion grupo": "TRAGOS",
+    "precio": 105
+  },
+  {
+    "idproducto": "06195",
+    "Nombre producto": "CAIPIRIÑA",
+    "descripcion grupo": "TRAGOS",
+    "precio": 120
+  },
+  {
+    "idproducto": "06196",
+    "Nombre producto": "CAIPIROSKA",
+    "descripcion grupo": "TRAGOS",
+    "precio": 120
+  },
+  {
+    "idproducto": "06197",
+    "Nombre producto": "CUBA LIBRE",
+    "descripcion grupo": "TRAGOS",
+    "precio": 120
+  },
+  {
+    "idproducto": "06199",
+    "Nombre producto": "DEL BARMAN",
+    "descripcion grupo": "TRAGOS",
+    "precio": 220
+  },
+  {
+    "idproducto": "06200",
+    "Nombre producto": "DESTORNILLADOR",
+    "descripcion grupo": "TRAGOS",
+    "precio": 120
+  },
+  {
+    "idproducto": "06201",
+    "Nombre producto": "GIN TONIC",
+    "descripcion grupo": "TRAGOS",
+    "precio": 120
+  },
+  {
+    "idproducto": "06202",
+    "Nombre producto": "MARGARITA",
+    "descripcion grupo": "TRAGOS",
+    "precio": 120
+  },
+  {
+    "idproducto": "06151",
+    "Nombre producto": "SINFONIA DE DULCE DE LECHE",
+    "descripcion grupo": "TRAGOS",
+    "precio": 115
+  },
+  {
+    "idproducto": "47045",
+    "Nombre producto": "VIANDAS",
+    "descripcion grupo": "VARIOS",
+    "precio": 115
+  },
+  {
+    "idproducto": "47046",
+    "Nombre producto": "VARIOS",
+    "descripcion grupo": "VARIOS",
+    "precio": 2
+  },
+  {
+    "idproducto": "4713",
+    "Nombre producto": "COMPLEMENTO DE POLLO",
+    "descripcion grupo": "VARIOS",
+    "precio": 110
+  },
+  {
+    "idproducto": "4714",
+    "Nombre producto": "COMPLEMENTO DE CARNE",
+    "descripcion grupo": "VARIOS",
+    "precio": 110
+  },
+  {
+    "idproducto": "47024",
+    "Nombre producto": "ENJOY-MEDIANA",
+    "descripcion grupo": "VARIOS",
+    "precio": 62
+  },
+  {
+    "idproducto": "47025",
+    "Nombre producto": "ENJOY - COPETIN",
+    "descripcion grupo": "VARIOS",
+    "precio": 28
+  },
+  {
+    "idproducto": "47041",
+    "Nombre producto": "BOLSA PAPEL GRANDE",
+    "descripcion grupo": "VARIOS",
+    "precio": 20
+  },
+  {
+    "idproducto": "47042",
+    "Nombre producto": "NUEVO",
+    "descripcion grupo": "VARIOS",
+    "precio": 0
+  },
+  {
+    "idproducto": "47043",
+    "Nombre producto": "FRITAS",
+    "descripcion grupo": "VARIOS",
+    "precio": 0
+  },
+  {
+    "idproducto": "47044",
+    "Nombre producto": "HORNO",
+    "descripcion grupo": "VARIOS",
+    "precio": 0
+  },
+  {
+    "idproducto": "4758004",
+    "Nombre producto": "A YA-PEDIDOS YA",
+    "descripcion grupo": "VARIOS",
+    "precio": 127
+  },
+  {
+    "idproducto": "47033",
+    "Nombre producto": "A  YA GOURMET",
+    "descripcion grupo": "VARIOS",
+    "precio": 140
+  },
+  {
+    "idproducto": "01",
+    "Nombre producto": "VARIOS",
+    "descripcion grupo": "VARIOS",
+    "precio": 0
+  },
+  {
+    "idproducto": "58003",
+    "Nombre producto": "S P/ACOMPAÑAR CRIOLLA",
+    "descripcion grupo": "VARIOS",
+    "precio": 38
+  },
+  {
+    "idproducto": "047026",
+    "Nombre producto": "ENJOY- GRANDE",
+    "descripcion grupo": "VARIOS",
+    "precio": 70
+  },
+  {
+    "idproducto": "47031",
+    "Nombre producto": "S P/ACOMPAÑAR ALIOLO",
+    "descripcion grupo": "VARIOS",
+    "precio": 38
+  },
+  {
+    "idproducto": "47034",
+    "Nombre producto": "TORTILLA DE PAPA X2",
+    "descripcion grupo": "VARIOS",
+    "precio": 130
+  },
+  {
+    "idproducto": "47038",
+    "Nombre producto": "A-COSTO ENVIO 70$",
+    "descripcion grupo": "VARIOS",
+    "precio": 70
+  },
+  {
+    "idproducto": "47039",
+    "Nombre producto": "ENJOY-MEDIANA GOURMETT",
+    "descripcion grupo": "VARIOS",
+    "precio": 70
+  },
+  {
+    "idproducto": "47023",
+    "Nombre producto": "ENJOY-GRANDE GOURMETT",
+    "descripcion grupo": "VARIOS",
+    "precio": 78
+  },
+  {
+    "idproducto": "47022",
+    "Nombre producto": "S P/ACOMPAÑAR BARBACOA",
+    "descripcion grupo": "VARIOS",
+    "precio": 38
+  },
+  {
+    "idproducto": "4712",
+    "Nombre producto": "TAPAS X 12 MEDIANAS",
+    "descripcion grupo": "VARIOS",
+    "precio": 96
+  },
+  {
+    "idproducto": "4716",
+    "Nombre producto": "PAN X UNIDAD",
+    "descripcion grupo": "VARIOS",
+    "precio": 4.5
+  },
+  {
+    "idproducto": "4706",
+    "Nombre producto": "FIJOAS DOCENA",
+    "descripcion grupo": "VARIOS",
+    "precio": 195
+  },
+  {
+    "idproducto": "4710",
+    "Nombre producto": "LEHMEYUN  SOLO",
+    "descripcion grupo": "VARIOS",
+    "precio": 130
+  },
+  {
+    "idproducto": "4719",
+    "Nombre producto": "MASA EMP/TARTAS XKILO",
+    "descripcion grupo": "VARIOS",
+    "precio": 95
+  },
+  {
+    "idproducto": "4709",
+    "Nombre producto": "MANTECA 100 G",
+    "descripcion grupo": "VARIOS",
+    "precio": 48
+  },
+  {
+    "idproducto": "4705",
+    "Nombre producto": "A-COSTO ENVIO 85$",
+    "descripcion grupo": "VARIOS",
+    "precio": 85
+  },
+  {
+    "idproducto": "4715",
+    "Nombre producto": "CALZONE",
+    "descripcion grupo": "VARIOS",
+    "precio": 280
+  },
+  {
+    "idproducto": "4701",
+    "Nombre producto": "CREMA DOBLE CONAPROLE 250CC",
+    "descripcion grupo": "VARIOS",
+    "precio": 37
+  },
+  {
+    "idproducto": "4702",
+    "Nombre producto": "CROQUETA DE PAPA X2",
+    "descripcion grupo": "VARIOS",
+    "precio": 120
+  },
+  {
+    "idproducto": "4703",
+    "Nombre producto": "CUBIERTOS C/COSTO",
+    "descripcion grupo": "VARIOS",
+    "precio": 35
+  },
+  {
+    "idproducto": "4711",
+    "Nombre producto": "LEHMEYUN CON MUZZA",
+    "descripcion grupo": "VARIOS",
+    "precio": 150
+  },
+  {
+    "idproducto": "4707",
+    "Nombre producto": "FIJOAS X UNIDAD",
+    "descripcion grupo": "VARIOS",
+    "precio": 16.5
+  },
+  {
+    "idproducto": "4704",
+    "Nombre producto": "CUBIERTOS/VASOS DESCARTABLES",
+    "descripcion grupo": "VARIOS",
+    "precio": 3
+  },
+  {
+    "idproducto": "04726",
+    "Nombre producto": "PRE PIZZA",
+    "descripcion grupo": "VARIOS",
+    "precio": 75.64
+  },
+  {
+    "idproducto": "02",
+    "Nombre producto": "ENVIO",
+    "descripcion grupo": "VARIOS",
+    "precio": 0
+  },
+  {
+    "idproducto": "4717",
+    "Nombre producto": "TAPAS X 1 MEDIANAS",
+    "descripcion grupo": "VARIOS",
+    "precio": 8
+  },
+  {
+    "idproducto": "4718",
+    "Nombre producto": "ENJOY- COPETIN GOURMETT",
+    "descripcion grupo": "VARIOS",
+    "precio": 32
+  },
+  {
+    "idproducto": "47035",
+    "Nombre producto": "GRANDES CRUDAS MAYORISTA",
+    "descripcion grupo": "VARIOS",
+    "precio": 70
+  },
+  {
+    "idproducto": "47036",
+    "Nombre producto": "PRESA DE POLLO",
+    "descripcion grupo": "VARIOS",
+    "precio": 110
+  },
+  {
+    "idproducto": "47037",
+    "Nombre producto": "PRESA DE CARNE",
+    "descripcion grupo": "VARIOS",
+    "precio": 110
+  },
+  {
+    "idproducto": "4720",
+    "Nombre producto": "BOLSA CAMISETA CHICA",
+    "descripcion grupo": "VARIOS",
+    "precio": 4
+  },
+  {
+    "idproducto": "4721",
+    "Nombre producto": "BOLSA CAMISETA GRANDE",
+    "descripcion grupo": "VARIOS",
+    "precio": 6
+  },
+  {
+    "idproducto": "4708",
+    "Nombre producto": "QUESADILLAS",
+    "descripcion grupo": "VARIOS",
+    "precio": 380
+  },
+  {
+    "idproducto": "2301",
+    "Nombre producto": "WHISKY BALLANTINES FINEST",
+    "descripcion grupo": "WHISKY",
+    "precio": 90
+  },
+  {
+    "idproducto": "2302",
+    "Nombre producto": "WHISKY CHIVAS 12 AÑOS",
+    "descripcion grupo": "WHISKY",
+    "precio": 130
+  },
+  {
+    "idproducto": "2303",
+    "Nombre producto": "WHISKY IMPORTADO",
+    "descripcion grupo": "WHISKY",
+    "precio": 90
+  },
+  {
+    "idproducto": "2304",
+    "Nombre producto": "WHISKY J Y B",
+    "descripcion grupo": "WHISKY",
+    "precio": 95
+  },
+  {
+    "idproducto": "2305",
+    "Nombre producto": "WHISKY WILLIAM",
+    "descripcion grupo": "WHISKY",
+    "precio": 95
+  },
+  {
+    "idproducto": "2306",
+    "Nombre producto": "WHISKY JAMESON",
+    "descripcion grupo": "WHISKY",
+    "precio": 95
+  },
+  {
+    "idproducto": "2307",
+    "Nombre producto": "WHISKY JONNIE WALKER",
+    "descripcion grupo": "WHISKY",
+    "precio": 95
+  },
+  {
+    "idproducto": "2308",
+    "Nombre producto": "WHISKY SANDY MAC",
+    "descripcion grupo": "WHISKY",
+    "precio": 95
+  }
+]
